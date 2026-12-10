@@ -48,7 +48,7 @@ h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.05;margin:0;text
 .dow{font-size:12px;color:var(--mut);text-align:center}
 .day{aspect-ratio:1/1.05;border-radius:8px;background:var(--bg);border:1px solid var(--line);padding:5px 6px;display:flex;flex-direction:column;justify-content:space-between;text-decoration:none;color:var(--ink);font-size:13px}
 .day.off{opacity:.35;background:transparent}
-.day .bars{display:flex;flex-direction:column;gap:2px}.day i{display:block;height:7px;border-radius:4px}.day i.sb{background:transparent!important;border:2px solid var(--ink);height:7px}
+.day em.fm{font:600 10.5px var(--sans);font-style:normal;background:var(--butter);color:#2B2623;border-radius:6px;padding:2px 5px;align-self:flex-start;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}@media(max-width:520px){.day em.fm{font-size:0;padding:0;width:10px;height:10px;border-radius:50%}}.day .bars{display:flex;flex-direction:column;gap:2px}.day i{display:block;height:7px;border-radius:4px}.day i.sb{background:transparent!important;border:2px solid var(--ink);height:7px}
 .day.key{outline:2px solid var(--pen);outline-offset:-2px}
 .day small{font-family:var(--hand);color:var(--pen);font-size:15px;line-height:.9}
 a.day:hover,a.day:focus-visible{border-color:var(--ink);outline:none}
@@ -58,23 +58,16 @@ a.day:hover,a.day:focus-visible{border-color:var(--ink);outline:none}
 @media(max-width:420px){.day{font-size:11px;padding:3px}.day small{display:none}}
 </style>
 <header class="wrap top">
-  <div class="brand"><img src="logo.png" alt="The Confidence Rebirth" width="158" height="52"><span class="note">social media content plan · updated 10 Dec</span></div>
+  <div class="brand"><img src="logo.png" alt="The Confidence Rebirth" width="158" height="52"><span class="note">@theconfidencerebirth</span></div>
   <div class="hero">
     <div>
-      <h1>December content plan for @theconfidencerebirth</h1>
-      <p class="lede">Every post from Thursday 10 to Thursday 31 December, written and drawn as it will look. Yellow tags are feed posts. Black tags are stories. The team posts the plan. Dani posts whenever she likes on top, as collabs.</p>
-      <ul class="facts">
-        <li><b id="fPosts">16</b><span>feed posts</span></li>
-        <li><b>2</b><span>free lives pushed (13 Dec, 5 Jan)</span></li>
-        <li><b>3</b><span>countdown stories (10–12 Dec)</span></li>
-        <li><b>0</b><span>new filming needed</span></li>
-        <li><b>3–5</b><span>Dani free roam posts</span></li>
-      </ul>
+      <h1>December content plan</h1>
+      <p class="lede"><b id="fPosts">17</b> feed posts from 10 to 31 Dec. About 4 a week, not every day. Stories and Dani's own posts go on top.</p>
     </div>
     <div class="cal" aria-label="December posting calendar">
-      <h2>December at a glance</h2>
+      <h2>Feed post days</h2>
       <div class="grid" id="cal"></div>
-      <div class="legend" id="legend"></div>
+      
     </div>
   </div>
 </header>
@@ -94,23 +87,7 @@ a.day:hover,a.day:focus-visible{border-color:var(--ink);outline:none}
 .who p{color:var(--ink2);margin:6px 0}
 @media(max-width:760px){.mix{grid-template-columns:minmax(0,1fr)}.bar{grid-template-columns:7.5em minmax(0,1fr) 3.2em}}
 </style>
-<section class="wrap band" id="mix-sec">
-  <div class="mix">
-    <div>
-      <h2>What we're posting</h2>
-      <p class="sub">Share of the <span class="nTot">16</span> feed posts. About 4 to 5 a week. Value first, so the asks land: roughly two posts that help for every one that sells.</p>
-      <div id="bars"></div>
-    </div>
-    <div class="who">
-      <h2>Who posts it</h2>
-      <p class="sub">Dani's posts are free roam: no dates, no pressure. Everything else is planned below.</p>
-      <div class="split"><div class="t">Team ≈ 80–90%</div><div class="d">Dani</div></div>
-      <p><b>Team:</b> <span class="nTot">16</span> feed posts plus daily stories, built and scheduled from this page.</p>
-      <p><b>Dani:</b> 3 to 5 posts in December (10–20%), posted as a collab with @theconfidencerebirth so they land on both pages.</p>
-      <p class="note" style="margin-top:12px">Dani's ideas are at the bottom ↓</p>
-    </div>
-  </div>
-</section>
+
 
 <style>
 .filters{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 0}
@@ -144,7 +121,7 @@ a.day:hover,a.day:focus-visible{border-color:var(--ink);outline:none}
 :root[data-theme=dark] .k-story{background:#F1EADF;color:#2B2623}
 .post.is-story{margin-left:clamp(0px,7.2em,10vw);border-top:1px dashed var(--line);padding:14px 16px 18px;background:var(--bg2);border-radius:12px;margin-top:6px;margin-bottom:10px}
 .post.is-story .slide{aspect-ratio:9/16;flex-basis:180px}
-.post.is-story .cap{display:none}
+.post.is-story .capd{display:none}
 .slide.vidwrap{flex:0 0 270px;aspect-ratio:9/16;padding:0;background:#000;display:block}
 .slide.vidwrap::before{display:none}
 .slide.vidwrap video{width:100%;height:100%;object-fit:cover;display:block;border-radius:6px}
@@ -172,7 +149,7 @@ background:#F7F3EA repeating-linear-gradient(#F7F3EA 0 25px,rgba(96,120,150,.17)
 .slide.reel .hl{color:#2B2623}
 .slide.reel .foot{position:absolute;top:12px;left:12px;right:12px;font:500 11px/1.35 var(--sans);color:rgba(255,255,255,.75);text-align:left}
 .slide.reel .h{color:rgba(255,255,255,.6);left:12px}
-.cap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px 16px;background:var(--bg2);border-radius:10px;padding:14px 16px;margin-top:4px}
+.capd summary{cursor:pointer;font-weight:600;font-size:14px;padding:6px 0;color:var(--ink2)}.capd summary:focus-visible{outline:2px solid var(--pen)}.cap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px 16px;background:var(--bg2);border-radius:10px;padding:14px 16px;margin-top:4px}
 .cap p{margin:0;white-space:pre-line;font-size:14.5px}
 .cap .lab{font-weight:600;font-size:12.5px;color:var(--mut);grid-column:1/-1;margin-bottom:-6px}
 .btn{font:600 13px var(--sans);min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--ink);background:var(--butter);color:#2B2623;cursor:pointer;align-self:start;white-space:nowrap}
@@ -202,60 +179,44 @@ footer{padding:30px 0 50px;color:var(--mut);font-size:13px}
 .ph.av img{opacity:.45;filter:grayscale(.6)}.ph.av figcaption span{color:var(--pen)}
 </style>
 <section class="wrap band" id="photos">
-  <h2 style="font-size:clamp(30px,3.6vw,40px);margin-bottom:8px">Dani's photo library</h2>
-  <p class="sub">New photos for posts and stories, so we stop reusing the website ones. Full size files are in the repo's photos folder.</p>
+  <h2 style="font-size:clamp(30px,3.6vw,40px);margin-bottom:8px">Photos to use</h2>
+  
   <div class="lib"><figure class="ph"><img src="photos/thumbs/street-smiling.jpg" alt="Dani: Street, smiling" loading="lazy"><figcaption><b>Street, smiling</b><span>Good for Rebirth posts</span></figcaption></figure><figure class="ph"><img src="photos/thumbs/street-hands-on-hips.jpg" alt="Dani: Street, hands on hips" loading="lazy"><figcaption><b>Street, hands on hips</b><span>Good for Rebirth posts</span></figcaption></figure><figure class="ph"><img src="photos/thumbs/street-full-length.jpg" alt="Dani: Street, full length" loading="lazy"><figcaption><b>Street, full length</b><span>Good for Rebirth posts</span></figcaption></figure><figure class="ph"><img src="photos/thumbs/close-up-portrait.jpg" alt="Dani: Close up portrait" loading="lazy"><figcaption><b>Close up portrait</b><span>Good for Rebirth posts</span></figcaption></figure><figure class="ph"><img src="photos/thumbs/mic-portrait-smiling.jpg" alt="Dani: At the mic, smiling" loading="lazy"><figcaption><b>At the mic, smiling</b><span>Good for Rebirth posts</span></figcaption></figure><figure class="ph"><img src="photos/thumbs/stage-speaking.jpg" alt="Dani: On stage, speaking" loading="lazy"><figcaption><b>On stage, speaking</b><span>Good for Rebirth posts</span></figcaption></figure><figure class="ph"><img src="photos/thumbs/stage-listening.jpg" alt="Dani: On stage, listening" loading="lazy"><figcaption><b>On stage, listening</b><span>Good for Rebirth posts</span></figcaption></figure><figure class="ph"><img src="photos/thumbs/bts-holding-monitor.jpg" alt="Dani: Behind the scenes, holding the monitor" loading="lazy"><figcaption><b>Behind the scenes, holding the monitor</b><span>Good for Rebirth posts</span></figcaption></figure><figure class="ph av"><img src="photos/thumbs/pod-shoot-laughing.jpg" alt="Dani: Podcast shoot" loading="lazy"><figcaption><b>Podcast shoot</b><span>Shows The Confidence Hour branding. Keep off the Rebirth page.</span></figcaption></figure><figure class="ph av"><img src="photos/thumbs/pod-shoot-photographer-1.jpg" alt="Dani: Podcast shoot" loading="lazy"><figcaption><b>Podcast shoot</b><span>Shows The Confidence Hour branding. Keep off the Rebirth page.</span></figcaption></figure><figure class="ph av"><img src="photos/thumbs/pod-shoot-photographer-2.jpg" alt="Dani: Podcast shoot" loading="lazy"><figcaption><b>Podcast shoot</b><span>Shows The Confidence Hour branding. Keep off the Rebirth page.</span></figcaption></figure><figure class="ph av"><img src="photos/thumbs/pod-shoot-photographer-3.jpg" alt="Dani: Podcast shoot" loading="lazy"><figcaption><b>Podcast shoot</b><span>Shows The Confidence Hour branding. Keep off the Rebirth page.</span></figcaption></figure></div>
 </section>
 <section class="wrap band" id="dani">
-  <div class="two">
-    <div>
-      <h2>Dani's free roam</h2>
-      <p class="sub">Post whenever it feels right. Always add @theconfidencerebirth as a collaborator. Two asks have dates on them because they fill the lives; the rest are ideas.</p>
-      <ul class="list">
-        <li><b>Ask 1: "Come to my free live this Sunday" (by Fri 11 Dec)</b><span>30 seconds to camera. Who it's for, what you'll cover, link in bio. This one post will do more for the 13 Dec live than anything the team posts.</span></li>
-        <li><b>Ask 2: "Last free live before coaching starts" (by Sat 2 Jan)</b><span>Same idea for Tue 5 Jan. Mention coaching starts Sun 10 Jan.</span></li>
-        <li><b>The moment I knew I'd lost my confidence</b><span>Your real story, then what you did next. The post people will remember.</span></li>
-        <li><b>My 5 pillars in 60 seconds</b><span>Reawaken, Repair, Rewire, Refocus, Rebuild. One line each.</span></li>
-        <li><b>Answer a DM on camera</b><span>Pick a real question from your DMs (no names) and answer it straight.</span></li>
-        <li><b>The boundary I'm setting this Christmas</b><span>Pairs with the team's 21 Dec post.</span></li>
-        <li><b>Behind the scenes</b><span>Prepping a live, filming the course, a voice note to the group. Shows it's real.</span></li>
-      </ul>
-    </div>
-    <div>
-      <h2>Stories every day</h2>
-      <p class="sub">Stories keep warm followers moving. One or two a day, run by the team.</p>
-      <ul class="list" id="stories"></ul>
-    </div>
-  </div>
+  <h2 style="font-size:clamp(30px,3.6vw,40px);margin-bottom:8px">Dani's posts</h2>
+  <p class="sub">Whenever she likes, as a collab with @theconfidencerebirth. Ideas:</p>
+  <ul class="list">
+    <li><b>"Come to my free live this Sunday" (by Fri 11 Dec)</b></li>
+    <li><b>"Last free live before coaching" (by Sat 2 Jan)</b></li>
+    <li><b>The moment I knew I'd lost my confidence</b></li>
+    <li><b>My 5 pillars in 60 seconds</b></li>
+    <li><b>Answering a DM on camera</b></li>
+    <li><b>Behind the scenes</b></li>
+  </ul>
 </section>
 
 <section class="wrap band" style="padding-top:0">
-  <h2 style="font-size:clamp(30px,3.6vw,40px);margin-bottom:14px">House rules for every post</h2>
-  <ol class="rules">
-    <li><b>One ask per post.</b> Quiz, free community or apply. Never two.</li>
-    <li><b>Caption starts with the hook,</b> not "hey loves". The first line is all most people see.</li>
-    <li><b>Highlighter on one line per slide,</b> using the real stroke from the website. Same paper every time so the feed reads as one notebook.</li>
-    <li><b>Collab with @danidmc</b> on the 5 Methods post (15 Dec), both workshop promos and the 30 Dec doors open post.</li>
-    <li><b>Never call women by their type name.</b> "The People Pleaser Confidence Type", not "people pleasers".</li>
-    <li><b>Dani is "your confidence coach"</b> in copy, nothing else.</li>
-    <li><b>Pins:</b> keep the announcement and Meet Dani pinned; the third pin becomes the 5 Methods post from 15 Dec.</li>
-    <li><b>Post time:</b> once Instagram Insights shows when followers are most active, post about an hour before that peak and keep it the same all month.</li>
-    <li><b>Reply to every comment in the first hour.</b> It's the cheapest reach there is.</li>
-    <li><b>Saved for January:</b> the Imposter and Main Character reels, "10 things confident women stopped apologising for" and "If Christmas feels heavy".</li>
-  </ol>
+  <h2 style="font-size:clamp(30px,3.6vw,40px);margin-bottom:14px">Rules</h2>
+  <ul class="list">
+    <li><b>One ask per post: quiz, free community or apply.</b></li>
+    <li><b>Hook first in every caption.</b></li>
+    <li><b>Reply to every comment in the first hour.</b></li>
+    <li><b>Pin the 5 Methods post from 15 Dec.</b></li>
+  </ul>
 </section>
-<footer class="wrap">The Confidence Rebirth · December 2026 plan. Workshop times live in the free Circle community; add them to captions once set. Proof posts only ever use real messages, shared with permission.</footer>
+<footer class="wrap"></footer>
 
 <script>
 {
 const M={headtoe:{n:"Head to Toe",t:"#F2B8B0"},gogetter:{n:"Go Getter",t:"#F6C68A"},beyond:{n:"Beyond the Mirror",t:"#D4C6EE"},boundary:{n:"Boundary Boss",t:"#BBD5EE"},comeback:{n:"Comeback",t:"#BBD6B5"}};
 const C={value:{n:"Value carousels",c:"#E9C64A"},reel:{n:"Dani reels",c:"#B4544A"},live:{n:"Free live pushes",c:"#3F6E9C"},offer:{n:"Methods and offer",c:"#6E58A8"},proof:{n:"Proof",c:"#4E7A4A"},season:{n:"Seasonal",c:"#B8661A"}};
-const F={car:"Carousel",reel:"Reel",single:"Single image"};
+const F2={car:"Carousel",reel:"Reel",single:"Photo"};const F={car:"Carousel",reel:"Reel",single:"Single image"};
 const WEEKS=[
- {w:1,t:"Week 1 · 10–13 Dec: get them to the free live",g:"Introduce the Confidence Types, give real value, and fill Sunday's free live with Dani."},
- {w:2,t:"Week 2 · 14–20 Dec: meet the five methods",g:"Recap the live, show the five methods and open applications for coaching starting 10 January."},
- {w:3,t:"Week 3 · 21–27 Dec: Christmas without shrinking",g:"The hardest week for boundaries and grief. Lead with care, sell softly, save-worthy posts only."},
- {w:4,t:"Week 4 · 28–31 Dec: your rebirth starts now",g:"New Year is the brand's moment. Turn resolution energy into applications and seats for the 5 January live."},
+ {w:1,t:"10–13 Dec · Get them to the free live",g:"Introduce the Confidence Types, give real value, and fill Sunday's free live with Dani."},
+ {w:2,t:"14–20 Dec · Meet the five methods",g:"Recap the live, show the five methods and open applications for coaching starting 10 January."},
+ {w:3,t:"21–27 Dec · Christmas without shrinking",g:"The hardest week for boundaries and grief. Lead with care, sell softly, save-worthy posts only."},
+ {w:4,t:"28–31 Dec · Your rebirth starts now",g:"New Year is the brand's moment. Turn resolution energy into applications and seats for the 5 January live."},
  {w:5,t:"Saved for January",g:"Finished posts held back so December isn't crowded. Ready to drop into January's plan."}];
 const P=[
 {d:11,w:1,f:"reel",c:"reel",t:"Quiz reveal reel: People Pleaser Confidence Type",vid:"PP",foot:"Edited reel ready: PP_Reel_Edited.mp4 (39s, captions, zooms, end card).",
@@ -371,36 +332,30 @@ function postHTML(p){
   if(p.collab) tags.push(`<span class="tag">Collab with Dani</span>`);
   return `<article class="post${p.story?" is-story":""}${done[id]?" is-done":""}" id="${id}" data-f="${p.f}" data-c="${p.c}" data-s="${p.story?1:0}" data-j="${p.jan?1:0}">
   <div class="ph"><div class="date">${when}</div>
-  <div><span class="kind ${p.story?"k-story":"k-feed"}">${p.story?"Story":"Feed post"}</span><h3>${esc(p.t)}</h3><div class="tags">${tags.join("")}</div></div>
+  <div><span class="kind ${p.story?"k-story":"k-feed"}">${p.story?"Story":"Feed · "+F2[p.f]}${p.collab?" · collab with Dani":""}</span><h3>${esc(p.t)}</h3></div>
   <label class="done"><input type="checkbox" data-id="${id}" ${done[id]?"checked":""}> Posted</label></div>
   <div class="strip" tabindex="0" aria-label="Slides">${p.vid?`<div class="slide vidwrap"><video src="reels/${p.vid}.mp4" poster="reels/${p.vid}.jpg" controls playsinline preload="none"></video><span class="vl">The real reel. Press play</span></div>`:""}${p.vid?"":p.s.map((s,i)=>slideHTML(s,i,p.s.length,p)).join("")}</div>
-  <div class="cap"><span class="lab">Caption</span><p>${esc(p.cap)}</p><button class="btn" data-cap="${p.id}">Copy caption</button></div>
+  <details class="capd"><summary>Caption</summary><div class="cap"><p>${esc(p.cap)}</p><button class="btn" data-cap="${p.id}">Copy caption</button></div></details>
   ${p.note?`<p class="extra"><span class="note">note:</span> ${esc(p.note)}</p>`:""}
   </article>`;
 }
-document.getElementById("weeks").innerHTML=WEEKS.map(w=>`<section class="week"><h2>${esc(w.t)}</h2><p class="goal">${esc(w.g)}</p>${P.filter(p=>p.w===w.w).map(postHTML).join("")}</section>`).join("");
+document.getElementById("weeks").innerHTML=WEEKS.map(w=>`<section class="week"><h2>${esc(w.t)}</h2>${P.filter(p=>p.w===w.w).map(postHTML).join("")}</section>`).join("");
 
 /* calendar */
 const keys={13:"Free live",25:"Christmas",31:"NYE"};
 let cal=["Mon","Tue","Wed","Thu","Fri","Sat","Sun"].map(x=>`<div class="dow">${x}</div>`).join("");
-for(let d=7;d<=31;d++){const ps=FEED.filter(x=>x.d===d),p=ps[0]||SP.find(x=>x.d===d);
-  cal+=p?`<a class="day${keys[d]?" key":""}" href="#${p.id}" title="${esc(ps.map(x=>x.t).join(" + "))}"><span>${d}</span>${keys[d]?`<small>${keys[d]}</small>`:""}<span class="bars">${ps.map(x=>`<i style="background:${C[x.c].c}"></i>`).join("")}${SP.filter(x=>x.d===d).map(()=>`<i class="sb"></i>`).join("")}</span></a>`
+for(let d=7;d<=31;d++){const ps=FEED.filter(x=>x.d===d),p=ps[0];
+  cal+=p?`<a class="day${keys[d]?" key":""}" href="#${p.id}" title="${esc(ps.map(x=>x.t).join(" + "))}"><span>${d}</span>${keys[d]?`<small>${keys[d]}</small>`:""}<em class="fm">${ps.map(x=>F2[x.f]).join(" + ")}</em></a>`
         :(d<10?`<div class="day off" aria-hidden="true"></div>`:`<div class="day off"><span>${d}</span></div>`)}
 cal+=`<div class="day off"></div><div class="day off"></div><div class="day off"></div>`;
 document.getElementById("cal").innerHTML=cal;
-document.getElementById("legend").innerHTML=`<span class="lg-feed">Filled bar = feed post</span><span class="lg-story">Outlined bar = story</span>`+Object.entries(C).filter(([k])=>FEED.some(p=>p.c===k)).map(([k,c])=>c).map(c=>`<span style="--c:${c.c}">${c.n}</span>`).join("");
-
-/* mix */
-const tot=FEED.length;document.getElementById("fPosts").textContent=tot;document.querySelectorAll(".nTot").forEach(e=>e.textContent=tot);
-document.getElementById("bars").innerHTML=Object.entries(C).map(([k,c])=>{const n=FEED.filter(p=>p.c===k).length,pc=Math.round(n/tot*100);if(!n)return"";
-  return `<div class="bar"><span>${c.n}</span><div class="track"><i style="--c:${c.c};width:${pc}%"></i></div><b>${n} · ${pc}%</b></div>`}).join("")
- +(()=>{const f=Object.entries(F).map(([k,v])=>`${v}s ${FEED.filter(p=>p.f===k).length}`).join(", ");return `<p class="sub" style="margin-top:14px">By format: ${f}.</p>`})();
 
 /* stories */
-document.getElementById("stories").innerHTML=STORIES.map(([a,b])=>`<li><b>${a}</b><span>${esc(b)}</span></li>`).join("");
 
+
+const tot=FEED.length;document.getElementById("fPosts").textContent=tot;
 /* filters */
-const FL=[["all","Everything"],["feed","Feed only"],["story","Stories"],["reel","Reels"],["car","Carousels"],["jan","January"]];
+const FL=[["all","Everything"],["feed","Feed posts"],["story","Stories"],["jan","January"]];
 const fw=document.getElementById("filters");
 fw.innerHTML=FL.map(([k,v],i)=>`<button class="chip" data-k="${k}" aria-pressed="${i===0}">${v}</button>`).join("")+`<span class="prog" id="prog"></span>`;
 const prog=()=>{const n=Object.values(done).filter(Boolean).length;document.getElementById("prog").textContent=`${n} of ${tot+P.filter(p=>p.story).length} done`};prog();
