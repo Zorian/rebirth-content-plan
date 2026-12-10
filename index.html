@@ -195,6 +195,17 @@ background:#F7F3EA repeating-linear-gradient(#F7F3EA 0 25px,rgba(96,120,150,.17)
 footer{padding:30px 0 50px;color:var(--mut);font-size:13px}
 @media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
 </style>
+<style>
+.lib{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px;margin-top:16px}
+.ph{margin:0}.ph img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:8px;display:block;background:var(--bg2)}
+.ph figcaption{font-size:13px;margin-top:6px;line-height:1.35}.ph figcaption b{display:block;font-weight:600}.ph figcaption span{color:var(--mut)}
+.ph.av img{opacity:.45;filter:grayscale(.6)}.ph.av figcaption span{color:var(--pen)}
+</style>
+<section class="wrap band" id="photos">
+  <h2 style="font-size:clamp(30px,3.6vw,40px);margin-bottom:8px">Dani's photo library</h2>
+  <p class="sub">New photos for posts and stories, so we stop reusing the website ones. Full size files are in the repo's photos folder.</p>
+  <div class="lib"><figure class="ph"><img src="photos/thumbs/street-smiling.jpg" alt="Dani: Street, smiling" loading="lazy"><figcaption><b>Street, smiling</b><span>Good for Rebirth posts</span></figcaption></figure><figure class="ph"><img src="photos/thumbs/street-hands-on-hips.jpg" alt="Dani: Street, hands on hips" loading="lazy"><figcaption><b>Street, hands on hips</b><span>Good for Rebirth posts</span></figcaption></figure><figure class="ph"><img src="photos/thumbs/street-full-length.jpg" alt="Dani: Street, full length" loading="lazy"><figcaption><b>Street, full length</b><span>Good for Rebirth posts</span></figcaption></figure><figure class="ph"><img src="photos/thumbs/close-up-portrait.jpg" alt="Dani: Close up portrait" loading="lazy"><figcaption><b>Close up portrait</b><span>Good for Rebirth posts</span></figcaption></figure><figure class="ph"><img src="photos/thumbs/mic-portrait-smiling.jpg" alt="Dani: At the mic, smiling" loading="lazy"><figcaption><b>At the mic, smiling</b><span>Good for Rebirth posts</span></figcaption></figure><figure class="ph"><img src="photos/thumbs/stage-speaking.jpg" alt="Dani: On stage, speaking" loading="lazy"><figcaption><b>On stage, speaking</b><span>Good for Rebirth posts</span></figcaption></figure><figure class="ph"><img src="photos/thumbs/stage-listening.jpg" alt="Dani: On stage, listening" loading="lazy"><figcaption><b>On stage, listening</b><span>Good for Rebirth posts</span></figcaption></figure><figure class="ph"><img src="photos/thumbs/bts-holding-monitor.jpg" alt="Dani: Behind the scenes, holding the monitor" loading="lazy"><figcaption><b>Behind the scenes, holding the monitor</b><span>Good for Rebirth posts</span></figcaption></figure><figure class="ph av"><img src="photos/thumbs/pod-shoot-laughing.jpg" alt="Dani: Podcast shoot" loading="lazy"><figcaption><b>Podcast shoot</b><span>Shows The Confidence Hour branding. Keep off the Rebirth page.</span></figcaption></figure><figure class="ph av"><img src="photos/thumbs/pod-shoot-photographer-1.jpg" alt="Dani: Podcast shoot" loading="lazy"><figcaption><b>Podcast shoot</b><span>Shows The Confidence Hour branding. Keep off the Rebirth page.</span></figcaption></figure><figure class="ph av"><img src="photos/thumbs/pod-shoot-photographer-2.jpg" alt="Dani: Podcast shoot" loading="lazy"><figcaption><b>Podcast shoot</b><span>Shows The Confidence Hour branding. Keep off the Rebirth page.</span></figcaption></figure><figure class="ph av"><img src="photos/thumbs/pod-shoot-photographer-3.jpg" alt="Dani: Podcast shoot" loading="lazy"><figcaption><b>Podcast shoot</b><span>Shows The Confidence Hour branding. Keep off the Rebirth page.</span></figcaption></figure></div>
+</section>
 <section class="wrap band" id="dani">
   <div class="two">
     <div>
@@ -268,9 +279,9 @@ const P=[
  cap:"Today's the day. See you live 🤍\n\nIf you've been shrinking, this one is for you. Join the free community through the link in bio and you're in.",
  note:"Last post of the countdown. Stories: reminder in the morning, 1 hour before, and \"we're live\" with the link sticker."},
 {story:true,d:10,w:1,f:"single",c:"live",t:"Countdown: 3 days to go",
- s:["{photo:img/cd-3.webp}3 days ==to go.==\n[sm]Free live with Dani. Sunday 13 December."],
+ s:["{photo:img/cd-3.jpg}3 days ==to go.==\n[sm]Free live with Dani. Sunday 13 December."],
  cap:"3 days to go 🤍\n\nFree live with Dani this Sunday. Join the free community through the link in bio to save your seat.",
- note:"Story, not feed: add a link sticker to the free community. Mock up uses a photo from the website; swap in your own pick."},
+ note:"Story, not feed: add a link sticker to the free community. Uses one of Dani's new photos from the library below."},
 {story:true,d:11,w:1,f:"single",c:"live",t:"Countdown: 2 days to go",
  s:["{photo:img/cd-2.jpg}2 days ==to go.==\n[sm]Free live with Dani. Sunday 13 December."],
  cap:"2 days to go. Who's coming? Drop a 🤍 below.\n\nJoin the free community through the link in bio to save your seat."},
