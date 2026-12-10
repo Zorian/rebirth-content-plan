@@ -361,7 +361,7 @@ const keys={13:"Free live",25:"Christmas",31:"NYE"};
 let cal=["Mon","Tue","Wed","Thu","Fri","Sat","Sun"].map(x=>`<div class="dow">${x}</div>`).join("");
 for(let d=7;d<=31;d++){const ps=P.filter(x=>x.d===d),p=ps[0];
   cal+=p?`<a class="day${keys[d]?" key":""}" href="#${p.id}" title="${esc(ps.map(x=>x.t).join(" + "))}"><span>${d}</span>${keys[d]?`<small>${keys[d]}</small>`:""}<span class="bars">${ps.map(x=>`<i style="background:${C[x.c].c}"></i>`).join("")}</span></a>`
-        :`<div class="day off"><span>${d}</span></div>`}
+        :(d<10?`<div class="day off" aria-hidden="true"></div>`:`<div class="day off"><span>${d}</span></div>`)}
 cal+=`<div class="day off"></div><div class="day off"></div><div class="day off"></div>`;
 document.getElementById("cal").innerHTML=cal;
 document.getElementById("legend").innerHTML=Object.values(C).map(c=>`<span style="--c:${c.c}">${c.n}</span>`).join("");
