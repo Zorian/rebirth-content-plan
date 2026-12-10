@@ -149,6 +149,7 @@ background:#F7F3EA repeating-linear-gradient(#F7F3EA 0 25px,rgba(96,120,150,.17)
 .slide p{margin:0 0 26px}.slide p+p.sm{margin-top:-26px}
 .slide p:last-child{margin:0}
 .slide .sm{font:500 12.5px/26px var(--sans);color:#4A433E}
+.slide .stk{position:absolute;right:12px;bottom:34px;transform:rotate(var(--r));filter:drop-shadow(0 3px 4px rgba(0,0,0,.22));pointer-events:none}.slide .stk.top{top:6px;right:44px;bottom:auto}.slide .penn{position:absolute;right:16px;bottom:38px;font-family:var(--hand);color:#B4382F;font-size:27px;line-height:1;transform:rotate(var(--r))}
 .slide .pen{font-family:var(--hand);color:#B4382F;font-size:24px;line-height:26px}
 .slide.photo{padding:0;justify-content:flex-start;background:#F7F3EA}.slide.photo::before{display:none}.slide.photo .pic{flex:1;background:#E8E1D3 center top/cover no-repeat}.slide.photo .pc{padding:12px 16px 26px;text-align:center}.slide.photo .pc p:first-child{font-size:30px;line-height:1}.slide.reel{aspect-ratio:9/16;flex-basis:180px;background:linear-gradient(160deg,#5b514a,#2B2623);color:#fff;font:600 15px/1.35 var(--sans);text-align:center;justify-content:flex-end;padding-bottom:46px}
 .slide.reel::before{display:none}
@@ -227,17 +228,17 @@ const P=[
 {d:11,w:1,f:"reel",c:"reel",t:"Quiz reveal reel: People Pleaser Confidence Type",mc:true,vid:"PP",foot:"Edited reel ready: PP_Reel_Edited.mp4 (39s, captions, zooms, end card).",
  s:["Do you say yes ==when you mean no?==","3 signs: you can't say no, you avoid conflict, ==you feel responsible for everyone.==","End card: Which Confidence Type ==are you?=="],
  cap:"Do you say yes when you mean no? 🤍\n\nThis is the People Pleaser Confidence Type. There are six types in total. Find yours with the free Confidence Quiz, link in bio. Takes two minutes.\n\n#confidencequiz #peoplepleaser #confidencecoach #theconfidencerebirth"},
-{d:12,w:1,f:"car",c:"value",m:"beyond",t:"You're not shy. You're shrinking.",
+{d:12,w:1,f:"car",c:"value",m:"beyond",t:"You're not shy. You're shrinking.",deco:[{i:4,stk:"strong-woman",w:62,r:8}],
  s:["You're not shy.\n==You're shrinking.==","Shy is how you're wired. Shrinking is ==something you learned to do.==","Signs you're shrinking:\n[sm]You apologise first.\nYou laugh off compliments.\nYou go quiet for others.\nYou wait to be invited.","None of that is your personality. ==It's protection.==","And what you learned, ==you can unlearn.==","Come and unlearn it live with Dani.\n==Free. Sunday 13 Dec.==\n[sm]Join the free community, link in bio"],
  cap:"You're not shy. You're shrinking. There's a difference, and it matters.\n\nShrinking is learned, which means it can be unlearned. Dani is going live for free this Sunday 13 December to show you how.\n\nJoin the free community to save your seat. Link in bio.\n\n#confidence #selfworth #womenempowerment #theconfidencerebirth"},
-{d:10,w:1,f:"car",c:"live",t:"Free live with Dani: Sunday 13 Dec",
+{d:10,w:1,f:"car",c:"live",t:"Free live with Dani: Sunday 13 Dec",deco:[{i:3,pen:"see you there ♡",r:-6}],
  s:["Free. Live.\n==With Dani.==\n[sm]Sunday 13 December","What we'll cover:\n[sm]The six Confidence Types and which one is running your life.\nWhy you shrink, and where it started.\nOne shift to make this week.","Who it's for:\n==The woman who's ready to come back to herself.==\n[sm]Not for everybody. For you if you're done shrinking.","How to join:\n==It's free.==\n[sm]Join the free community through the link in bio. Your seat and reminders are in there."],
  cap:"Free. Live. With Dani. Sunday 13 December.\n\nWe're covering the six Confidence Types, why you shrink, and one shift to make this week.\n\nJoin the free community to save your seat (link in bio). Time and reminders are inside.\n\nTag a friend who needs this 🤍",
  note:"Add the live time to the caption once it's set."},
 {d:17,w:2,f:"reel",c:"reel",t:"Quiz reveal reel: Overthinker Confidence Type",mc:true,vid:"Overthinker",foot:"Edited reel ready: Overthinker_Reel_Edited.mp4 (44s, captions, zooms, end card).",
  s:["Still replaying ==that conversation?==","3 signs: replaying the past, worst case what ifs, ==decision paralysis.==","End card: Which Confidence Type ==are you?=="],
  cap:"Still replaying that conversation from Tuesday? 😅\n\nThis is the Overthinker Confidence Type. Take the free Confidence Quiz to find yours, then join the free community for the next live with Dani on 5 January.\n\nLink in bio.\n\n#overthinking #confidencequiz #theconfidencerebirth"},
-{jan:true,d:24,w:5,f:"car",c:"value",t:"10 things confident women stopped apologising for",
+{jan:true,d:24,w:5,f:"car",c:"value",t:"10 things confident women stopped apologising for",deco:[{i:0,stk:"be-too-much",w:108,r:7}],
  s:["Things confident women ==stopped apologising for==","1. Taking up space\n2. Changing their mind\n3. Resting","4. Saying no\n5. Asking for more\n6. Their body","7. Leaving early\n8. Their ambition","9. Their feelings\n10. ==Being \"too much\"==","Which one are you leaving behind?\n==Comment it below.==\n[sm]Take the free quiz, link in bio"],
  cap:"Which one are you done apologising for? Comment the number 👇\n\nFind your Confidence Type with the free quiz. Link in bio.\n\n#confidentwomen #stopapologising #selflove #theconfidencerebirth"},
 {d:13,w:1,f:"single",c:"live",t:"Live day: see you today",key:"Free live",
@@ -262,27 +263,27 @@ const P=[
  s:["Missed Sunday's live?\n==Here's what we covered.==","The six Confidence Types.\n[sm]People Pleaser, Fixer, Overthinker, Hider, Imposter, Main Character. Most women are a mix of two.","Confidence isn't a personality trait.\n==It's a practice.==","Dani's five pillars:\n[sm]Reawaken. Repair. Rewire. Refocus. Rebuild.","Next free live: ==Tue 5 January.==\n[sm]Join the free community so you don't miss it"],
  cap:"Missed Sunday? Here's the short version.\n\nThe next free live is Tuesday 5 January, the last one before coaching starts. Join the free community (link in bio) so you get the reminder.\n\n#confidencecoaching #theconfidencerebirth",
  note:"After the live, swap slides 2 to 4 for the real best moments and one line Dani actually said."},
-{d:15,w:2,f:"car",c:"offer",t:"5 methods. Which one is yours?",
+{d:15,w:2,f:"car",c:"offer",t:"5 methods. Which one is yours?",deco:[{i:0,pen:"swipe →",r:-4}],
  s:["Five methods.\n==Which one is yours?==","{headtoe}Head to Toe\n[sm]For you if you pick yourself apart in the mirror and aren't comfortable in your own skin.","{gogetter}Go Getter\n[sm]For you if you're ready to back yourself, use your voice and go after your purpose.","{beyond}Beyond the Mirror\n[sm]For you if you've done the body work but self doubt still follows you into the job, the relationship, the room.","{boundary}Boundary Boss\n[sm]For you if saying no comes with guilt, and everyone's needs come before yours.","{comeback}Comeback\n[sm]For you if a breakup, a loss or a hard season took your spark.","Coaching starts ==Sunday 10 January.==\n[sm]Only 20 women per method each season. Apply, link in bio"],
  cap:"Five methods, five kinds of confidence. Which one is yours?\n\nEach one is taught through Dani's five pillars, live, five weeks, one pillar a week. Coaching starts Sunday 10 January and there are only 20 places per method this season.\n\nNot sure which? Take the free quiz first. Link in bio.",
  note:"Pin this post."},
 {jan:true,d:26,w:5,f:"reel",c:"reel",t:"Quiz reveal reel: Imposter Confidence Type",mc:true,vid:"Imposter",foot:"Edited reel ready: Imposter_Reel_Edited.mp4 (35s, captions, zooms, end card).",
  s:["Feel like you don't ==belong in the room?==","3 signs: self doubt, calling your wins luck, ==fear of being found out.==","End card: Which Confidence Type ==are you?=="],
  cap:"Waiting for someone to find out you're winging it? You're not the only one.\n\nThis is the Imposter Confidence Type. Take the free quiz to find yours. Link in bio.\n\n#impostersyndrome #confidencequiz #theconfidencerebirth"},
-{d:16,w:2,f:"car",c:"value",m:"headtoe",t:"Stop picking yourself apart in the mirror",
+{d:16,w:2,f:"car",c:"value",m:"headtoe",t:"Stop picking yourself apart in the mirror",deco:[{i:6,stk:"i-love-me",w:78,r:-7}],
  s:["Stop picking yourself apart in the mirror.\n==Try this instead.==","1. Catch the first thought. Don't argue with it. ==Just notice it.==","2. Ask: would I say this ==to my best friend?==","3. Name one thing your body did for you today. ==Not how it looks. What it did.==","4. Get dressed for the woman you're becoming, ==not the body you're waiting for.==","5. Walk away before the mirror ==turns into a trial.==","This is the Head to Toe Method.\n==Starts 10 January.==\n[sm]Apply, link in bio"],
  cap:"The mirror isn't the problem. The voice in your head when you look in it is.\n\nSave this for tomorrow morning. Then, if you're ready to change how you see yourself for good, the Head to Toe Method starts 10 January. Link in bio.\n\n#bodyconfidence #selflove #theconfidencerebirth"},
 {story:true,d:18,w:2,f:"car",c:"proof",t:"What you said after Sunday's live",
  s:["You showed up.\n==Here's what you said.==","[pen]Screenshot 1\n[sm]A real comment or DM from the live, name hidden unless she says yes.","[pen]Screenshot 2","[pen]Screenshot 3","Your turn next.\n==Free live, Tue 5 Jan.==\n[sm]Join the free community, link in bio"],
  cap:"This is why we do it 🤍\n\nThank you to everyone who came on Sunday. The next free live is Tuesday 5 January. Link in bio.",
  note:"Only real messages, with permission. If there aren't three good ones, swap this day for a value carousel."},
-{d:19,w:2,f:"car",c:"value",m:"comeback",t:"Your spark isn't gone. It's buried.",
+{d:19,w:2,f:"car",c:"value",m:"comeback",t:"Your spark isn't gone. It's buried.",deco:[{i:5,pen:"this one's for you",r:-5}],
  s:["Your spark isn't gone.\n==It's buried.==","Under the breakup.","Under the grief.","Under the year that took more than it gave.","Under the version of you ==that just had to survive.==","Coming back doesn't start with a glow up. ==It starts with one honest moment.==","The Comeback Method.\n==Starts 10 January.==\n[sm]Apply, link in bio"],
  cap:"If this year took your spark, it's not gone. It's buried.\n\nThe Comeback Method is for the woman who's ready to dig it back up. Coaching starts 10 January. Link in bio.\n\nSend this to someone who needs it 🤍"},
 {jan:true,d:20,w:5,f:"reel",c:"reel",t:"Quiz reveal reel: Hider Confidence Type",mc:true,vid:"Hider",foot:"Edited reel ready: Hider_Reel_Edited.mp4 (36s, captions, zooms, end card).",
  s:["Always covering up ==the parts you don't like?==","3 signs: critiquing yourself in the mirror, covering up, ==taking other people's comments personally.==","End card: Which Confidence Type ==are you?=="],
  cap:"Always covering up the parts you don't like? 🤍\n\nThis is the Hider Confidence Type. Take the free Confidence Quiz to find yours, and if this is you, the Head to Toe Method starts 10 January. Link in bio.\n\n#bodyconfidence #confidencequiz #theconfidencerebirth"},
-{d:21,w:3,f:"car",c:"value",m:"boundary",t:"Say this, not that: Christmas edition",
+{d:21,w:3,f:"car",c:"value",m:"boundary",t:"Say this, not that: Christmas edition",deco:[{i:6,stk:"be-good",w:100,r:6}],
  s:["Say this, not that:\n==Christmas edition==","Not: \"I'm so sorry, I really can't, I feel awful…\"\nSay: ==\"I won't make it this year. Have a lovely time.\"==","Not: laughing off \"So when are you settling down?\"\nSay: ==\"I'm happy where I am. How are you?\"==","Not: \"Fine, I'll host again.\"\nSay: ==\"I'm not hosting this year.\"==","Not: smiling through the comment about your plate.\nSay: ==\"I'm not discussing my body today.\"==","Not: staying until you're drained.\nSay: ==\"I'm heading off. This was lovely.\"==","Save it for the 25th.\n==You're allowed.==\n[sm]The Boundary Boss Method starts 10 Jan"],
  cap:"Save this before you walk into Christmas dinner 🎄\n\nYou don't need to explain, justify or apologise. Short and kind is enough.\n\nWhich one do you need most this year?\n\n#boundaries #christmas #peoplepleaser #theconfidencerebirth"},
 {d:23,w:3,f:"reel",c:"reel",t:"Quiz reveal reel: Fixer Confidence Type",mc:true,vid:"Fixer",foot:"Edited reel ready: Fixer_Reel_Edited.mp4 (39s, captions, zooms, end card).",
@@ -292,13 +293,13 @@ const P=[
  s:["If Christmas feels heavy this year, ==read this.==","You don't have to be merry ==to be okay.==","Missing someone and enjoying today ==can both be true.==","You're allowed to leave early, skip the call, ==sit this one out.==","Rest is not giving up.","Next year can be your comeback. ==It doesn't have to start today.==","[sm]Save this, or send it to someone who needs it.\n\nWith love, The Confidence Rebirth"],
  cap:"For anyone who's finding this time of year hard. You're not doing it wrong 🤍\n\nSave this, or send it to someone who needs it.",
  note:"No sales link in this one. Soft is the point."},
-{d:25,w:3,f:"single",c:"season",t:"A Christmas gift: permission",key:"Christmas",
+{d:25,w:3,f:"single",c:"season",t:"A Christmas gift: permission",deco:[{i:0,stk:"candles",w:44,r:5,top:1}],key:"Christmas",
  s:["A gift for you:\n==permission.==\n[sm]To rest. To say no. To eat the thing. To not explain. To be exactly who you are.\n\nMerry Christmas from Dani and The Confidence Rebirth"],
  cap:"Merry Christmas 🤍 Take what you need from this list today.\n\nWith love, Dani and The Confidence Rebirth"},
 {d:27,w:3,f:"car",c:"value",m:"gogetter",t:"This year didn't go to plan? Back yourself anyway.",
  s:["This year didn't go to plan?\n==Back yourself anyway.==","You don't need more proof you're capable. ==You need to stop waiting for permission.==","Write down three things you did this year ==that scared you.==","Say one goal out loud. To someone. ==Today.==","Stop shrinking your dreams to fit ==other people's comfort.==","Confident women aren't fearless. ==They stopped letting fear vote.==","The Go Getter Method.\n==Starts 10 January.==\n[sm]Apply, link in bio"],
  cap:"If this year didn't go to plan, good. Now you know what you want.\n\nThe Go Getter Method is for the woman ready to back herself, use her voice and go after her purpose, whether you're starting from zero or already confident and ready for more. Starts 10 January. Link in bio."},
-{d:28,w:4,f:"car",c:"value",t:"Don't make a resolution. Make a rebirth.",
+{d:28,w:4,f:"car",c:"value",t:"Don't make a resolution. Make a rebirth.",deco:[{i:0,pen:"save this for 1st Jan",r:-4}],
  s:["Don't make a resolution.\n==Make a rebirth.==","Resolutions ask you to become someone new.","A rebirth asks something different. ==Come back to you.==","Reawaken\n[sm]Remember who you were before you started shrinking.","Repair\n[sm]Heal what knocked you.","Rewire\n[sm]Rewrite the story you tell yourself.","Refocus\n[sm]Choose what gets your energy.","Rebuild\n[sm]Become her, on purpose.","==Your rebirth starts now.==\n[sm]Coaching starts 10 Jan. Apply, link in bio"],
  cap:"You don't need to become someone new. You need to come back to you.\n\nThese are Dani's five pillars, the method behind every Confidence Rebirth programme. Coaching starts Sunday 10 January. Link in bio.\n\n#newyear #confidence #theconfidencerebirth"},
 {d:29,w:4,f:"reel",c:"reel",t:"VSL cut: your rebirth starts now",mc:true,foot:"Footage: the website VSL. Cut the strongest 30–45s, captions on, end on the slogan.",
@@ -307,7 +308,7 @@ const P=[
 {d:30,w:4,f:"car",c:"offer",t:"Doors are open: coaching starts 10 January",
  s:["Doors are open.\n==Coaching starts 10 January.==","Group coaching\n[sm]Five weeks live with Dani, one pillar a week, with Q&A. Daily tasks and your workbook in between.\n\n==Only 20 women per method.==","1:1 with Dani\n[sm]Fully personal, with direct access to Dani for voice notes and messages.\n\n==Only 10 women each season.==","Not sure which method?\n[sm]Take the free quiz and it tells you.","==Apply now.==\n[sm]Link in bio. Questions? Message us here, it's quickest."],
  cap:"Doors are open 🤍\n\nGroup coaching and 1:1 with Dani start Sunday 10 January. Only 20 women per method and 10 women for 1:1 this season.\n\nApply through the link in bio, or message us here with questions.",},
-{d:31,w:4,f:"car",c:"live",t:"Leave these in 2026",key:"NYE",
+{d:31,w:4,f:"car",c:"live",t:"Leave these in 2026",deco:[{i:3,stk:"glow-girls",w:112,r:-5}],key:"NYE",
  s:["Leave these in 2026.","Apologising for existing.\nShrinking to fit in.\nWaiting to feel ready.","Saying yes when you mean no.\nPicking yourself apart.\nPeople who only clap when you're small.","Bring these into 2027:\n==your voice, your boundaries, your spark. You.==","Last free live before coaching.\n==Tue 5 January.==\n[sm]Join the free community, link in bio"],
  cap:"What are you leaving in 2026? Comment it below and let it go 👇\n\nThe last free live before coaching starts is Tuesday 5 January. Join the free community through the link in bio.\n\nHappy New Year 🤍"}
 ];
@@ -330,7 +331,8 @@ function slideHTML(raw,i,n,p){
     if(part.startsWith("[pen]")) return `<p class="pen">${md(part.slice(5)).replace(/\n/g,"<br>")}</p>`;
     return `<p>${md(part).replace(/\n/g,"<br>")}</p>`}).join("");
   if(p.f==="reel") return `<div class="slide reel">${i===0?`<div class="foot">${esc(p.foot)}</div>`:""}<span class="n">${i+1}/${n}</span>${body}<span class="h">on screen text</span></div>`;
-  return `<div class="slide${i===0?" cover":""}">${med}<span class="n">${i+1}/${n}</span>${body}<span class="h">@theconfidencerebirth</span></div>`;
+  const dec=(p.deco||[]).filter(x=>x.i===i).map(x=>x.stk?`<img class="stk${x.top?" top":""}" src="img/stk/${x.stk}.png" alt="" style="width:${x.w}px;--r:${x.r}deg">`:`<span class="penn" style="--r:${x.r}deg">${esc(x.pen)}</span>`).join("");
+  return `<div class="slide${i===0?" cover":""}">${med}<span class="n">${i+1}/${n}</span>${body}${dec}<span class="h">@theconfidencerebirth</span></div>`;
 }
 let done={};try{done=JSON.parse(localStorage.getItem("tcr-dec-done")||"{}")}catch(e){}
 function postHTML(p){
