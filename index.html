@@ -47,6 +47,10 @@ h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.05;margin:0;text
 .grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
 .dow{font-size:12px;color:var(--mut);text-align:center}
 .day{aspect-ratio:1/1.05;border-radius:8px;background:var(--bg);border:1px solid var(--line);padding:5px 6px;display:flex;flex-direction:column;justify-content:space-between;text-decoration:none;color:var(--ink);font-size:13px}
+.day.fd{background:#FBF3D2;border-color:#E9CF6A}.day.sd{background:#E3EEF8;border-color:#9DBEDD}
+:root[data-theme=dark] .day.fd{background:#3a3420}:root[data-theme=dark] .day.sd{background:#1f2a35}
+.day .bdg{display:flex;flex-wrap:wrap;gap:3px}.day em.fm.st,.key2 em.fm.st{background:#BBD5EE}
+.key2{display:flex;gap:8px;margin:-4px 0 12px}.key2 em.fm{font:600 12px var(--sans);font-style:normal;background:var(--butter);color:#2B2623;border-radius:6px;padding:3px 8px}
 .day.off{opacity:.35;background:transparent}
 .day em.fm{font:600 10.5px var(--sans);font-style:normal;background:var(--butter);color:#2B2623;border-radius:6px;padding:2px 5px;align-self:flex-start;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}@media(max-width:520px){.day em.fm{font-size:0;padding:0;width:10px;height:10px;border-radius:50%}}.day .bars{display:flex;flex-direction:column;gap:2px}.day i{display:block;height:7px;border-radius:4px}.day i.sb{background:transparent!important;border:2px solid var(--ink);height:7px}
 .day.key{outline:2px solid var(--pen);outline-offset:-2px}
@@ -65,7 +69,7 @@ a.day:hover,a.day:focus-visible{border-color:var(--ink);outline:none}
       <p class="lede"><b id="fPosts">17</b> feed posts from 10 to 31 Dec. About 4 a week, not every day. Stories and Dani's own posts go on top.</p>
     </div>
     <div class="cal" aria-label="December posting calendar">
-      <h2>Feed post days</h2>
+      <h2>When we post</h2><p class="key2"><em class="fm">Feed post</em><em class="fm st">Story</em></p>
       <div class="grid" id="cal"></div>
       
     </div>
@@ -211,7 +215,7 @@ footer{padding:30px 0 50px;color:var(--mut);font-size:13px}
 {
 const M={headtoe:{n:"Head to Toe",t:"#F2B8B0"},gogetter:{n:"Go Getter",t:"#F6C68A"},beyond:{n:"Beyond the Mirror",t:"#D4C6EE"},boundary:{n:"Boundary Boss",t:"#BBD5EE"},comeback:{n:"Comeback",t:"#BBD6B5"}};
 const C={value:{n:"Value carousels",c:"#E9C64A"},reel:{n:"Dani reels",c:"#B4544A"},live:{n:"Free live pushes",c:"#3F6E9C"},offer:{n:"Methods and offer",c:"#6E58A8"},proof:{n:"Proof",c:"#4E7A4A"},season:{n:"Seasonal",c:"#B8661A"}};
-const F2={car:"Carousel",reel:"Reel",single:"Photo"};const F={car:"Carousel",reel:"Reel",single:"Single image"};
+const F2={car:"Slides",reel:"Reel",single:"Photo"};const F={car:"Carousel",reel:"Reel",single:"Single image"};
 const WEEKS=[
  {w:1,t:"10–13 Dec · Get them to the free live",g:"Introduce the Confidence Types, give real value, and fill Sunday's free live with Dani."},
  {w:2,t:"14–20 Dec · Meet the five methods",g:"Recap the live, show the five methods and open applications for coaching starting 10 January."},
@@ -249,7 +253,11 @@ const P=[
 {story:true,d:12,w:1,f:"single",c:"live",t:"Countdown: 1 day to go",
  s:["{photo:img/cd-1.jpg}1 day ==to go.==\n[sm]Free live with Dani. Tomorrow."],
  cap:"Tomorrow 🤍\n\nFree live with Dani. Last chance to join the free community and save your seat. Link in bio."},
-{story:true,d:14,w:2,f:"car",c:"live",t:"Missed Sunday's live? Here's what we covered",
+{d:14,w:2,f:"reel",c:"live",t:"Live recap reel",foot:"Made from the live recording. On screen text below.",
+ s:["Missed Sunday's live? ==Here's a taste.==","Clip 1: Dani on the six Confidence Types","Clip 2: one line that landed","Clip 3: the one shift to make this week","Next free live: ==Tue 5 January.== Join the free community, link in bio."],
+ cap:"Missed Sunday's live? Here's a taste 🤍\n\nThe next free live with Dani is Tuesday 5 January, the last one before coaching starts. Join the free community through the link in bio so you don't miss it.",
+ note:"Send me the recording after the live and I'll cut a 30 to 45s reel. A Circle live stream only shows Dani and her slides, so no viewer faces. If chat comments show, I'll blur the names."},
+{story:true,d:14,w:2,f:"car",c:"live",t:"Story: missed it? Here's what we covered",
  s:["Missed Sunday's live?\n==Here's what we covered.==","The six Confidence Types.\n[sm]People Pleaser, Fixer, Overthinker, Hider, Imposter, Main Character. Most women are a mix of two.","Confidence isn't a personality trait.\n==It's a practice.==","Dani's five pillars:\n[sm]Reawaken. Repair. Rewire. Refocus. Rebuild.","Next free live: ==Tue 5 January.==\n[sm]Join the free community so you don't miss it"],
  cap:"Missed Sunday? Here's the short version.\n\nThe next free live is Tuesday 5 January, the last one before coaching starts. Join the free community (link in bio) so you get the reminder.\n\n#confidencecoaching #theconfidencerebirth",
  note:"After the live, swap slides 2 to 4 for the real best moments and one line Dani actually said."},
@@ -344,8 +352,9 @@ document.getElementById("weeks").innerHTML=WEEKS.map(w=>`<section class="week"><
 /* calendar */
 const keys={13:"Free live",25:"Christmas",31:"NYE"};
 let cal=["Mon","Tue","Wed","Thu","Fri","Sat","Sun"].map(x=>`<div class="dow">${x}</div>`).join("");
-for(let d=7;d<=31;d++){const ps=FEED.filter(x=>x.d===d),p=ps[0];
-  cal+=p?`<a class="day${keys[d]?" key":""}" href="#${p.id}" title="${esc(ps.map(x=>x.t).join(" + "))}"><span>${d}</span>${keys[d]?`<small>${keys[d]}</small>`:""}<em class="fm">${ps.map(x=>F2[x.f]).join(" + ")}</em></a>`
+for(let d=7;d<=31;d++){const ps=FEED.filter(x=>x.d===d),ss=SP.filter(x=>x.d===d),p=ps[0]||ss[0];
+  const cls=ps.length?"fd":"sd";
+  cal+=p?`<a class="day ${cls}${keys[d]?" key":""}" href="#${p.id}" title="${esc([...ps,...ss].map(x=>x.t).join(" + "))}"><span>${d}</span>${keys[d]?`<small>${keys[d]}</small>`:""}<span class="bdg">${ps.map(x=>`<em class="fm">${F2[x.f]}</em>`).join("")}${ss.length?`<em class="fm st">Story</em>`:""}</span></a>`
         :(d<10?`<div class="day off" aria-hidden="true"></div>`:`<div class="day off"><span>${d}</span></div>`)}
 cal+=`<div class="day off"></div><div class="day off"></div><div class="day off"></div>`;
 document.getElementById("cal").innerHTML=cal;
