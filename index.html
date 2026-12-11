@@ -319,7 +319,7 @@ const DN=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"];
 function slideHTML(raw,i,n,p){
   let med="",ph="";
   raw=raw.replace(/^\{photo:([^}]+)\}/,(x,u)=>{ph=u;return ""});
-  if(ph){const t=md(raw.split("\n[sm]")[0]),sub=raw.split("\n[sm]")[1]||"";return `<div class="slide photo"><div class="pic" style="background-image:url('${ph}')"></div><div class="pc"><p>${t}</p>${sub?`<p class="sm">${md(sub)}</p>`:""}</div><span class="h">@theconfidencerebirth</span></div>`}
+  if(ph){const t=md(raw.split("\n[sm]")[0]),sub=raw.split("\n[sm]")[1]||"";return `<div class="slide photo"><div class="pic" style="background-image:url('${ph}')"></div><div class="pc"><p>${t}</p>${sub?`<p class="sm">${md(sub)}</p>`:""}</div></div>`}
   raw=raw.replace(/^\{(\w+)\}/,(x,k)=>{med=`<img class="med" src="img/methods/${k}-sm.webp" alt="">`;return ""});
   if(!med&&i===0&&p.m) med=`<img class="med" src="img/methods/${p.m}-sm.webp" alt="">`;
   const body=raw.split(/\n(?=\[sm\]|\[pen\])/).map(part=>{
@@ -328,7 +328,7 @@ function slideHTML(raw,i,n,p){
     return `<p>${md(part).replace(/\n/g,"<br>")}</p>`}).join("");
   if(p.f==="reel") return `<div class="slide reel">${i===0?`<div class="foot">${esc(p.foot)}</div>`:""}<span class="n">${i+1}/${n}</span>${body}<span class="h">on screen text</span></div>`;
   const dec=(p.deco||[]).filter(x=>x.i===i).map(x=>x.stk?`<img class="stk${x.top?" top":""}" src="img/stk/${x.stk}.png" alt="" style="width:${x.w}px;--r:${x.r}deg">`:`<span class="penn" style="--r:${x.r}deg">${esc(x.pen)}</span>`).join("");
-  return `<div class="slide${i===0?" cover":""}">${med}<span class="n">${i+1}/${n}</span>${body}${dec}${i===n-1&&n>1?`<span class="h">@theconfidencerebirth</span>`:""}</div>`;
+  return `<div class="slide${i===0?" cover":""}">${med}<span class="n">${i+1}/${n}</span>${body}${dec}</div>`;
 }
 let done={};try{done=JSON.parse(localStorage.getItem("tcr-dec-done")||"{}")}catch(e){}
 function postHTML(p){
