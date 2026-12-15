@@ -151,6 +151,7 @@ background:#F7F3EA repeating-linear-gradient(#F7F3EA 0 25px,rgba(96,120,150,.17)
 .slide .sm{font:500 12.5px/26px var(--sans);color:#4A433E}
 .slide .stk{position:absolute;right:12px;bottom:34px;transform:rotate(var(--r));filter:drop-shadow(0 3px 4px rgba(0,0,0,.22));pointer-events:none}.slide .stk.top{top:6px;right:44px;bottom:auto}.slide .penn{position:absolute;right:16px;bottom:38px;font-family:var(--hand);color:#B4382F;font-size:27px;line-height:1;transform:rotate(var(--r))}
 .slide .pen{font-family:var(--hand);color:#B4382F;font-size:27px;line-height:26px}
+.slide .hand{font-family:var(--hand);color:#B4382F;font-size:37px;line-height:52px;margin:0 0 26px;letter-spacing:.2px;position:relative;top:-15px}.slide .hand .hl{background:none!important;color:inherit!important;padding:0!important;text-decoration:underline solid #B4382F 2px;text-underline-offset:5px}
 .slide.photo{padding:0;justify-content:flex-start;background:#F7F3EA}.slide.photo::before{display:none}.slide.photo .pic{flex:1;background:#E8E1D3 center top/cover no-repeat}.slide.photo .pc{padding:10px 12px 14px;text-align:center}.slide.photo .pc p{margin:0 0 4px}.slide.photo .pc .sm{font-size:11px;line-height:1.4}.slide.photo .pc p:first-child{font-size:27px;line-height:1.05}.slide.reel{aspect-ratio:9/16;flex-basis:180px;background:linear-gradient(160deg,#5b514a,#2B2623);color:#fff;font:600 15px/1.35 var(--sans);text-align:center;justify-content:flex-end;padding-bottom:46px}
 .slide.reel::before{display:none}
 .slide.reel .hl{color:#2B2623}
@@ -227,6 +228,7 @@ const WEEKS=[
  {w:3,t:"21–27 Dec · Christmas without shrinking",g:"The hardest week for boundaries and grief. Lead with care, sell softly. On the 27th, announce the New Year live."},
  {w:4,t:"28 Dec–3 Jan · New year, free live",g:"Turn resolution energy into seats for Tuesday's live. Every post this week has one ask: join the free community."},
  {w:5,t:"4–10 Jan · Live, then doors open",g:"Fill the live, officially open coaching the day after, then close strong before coaching starts on Sunday 10 January."},
+ {w:7,t:"11–17 Jan · Relatable, made to be reshared",g:"Coaching has started. Painful, relatable questions in Dani's red handwriting, made for people to repost to their stories."},
  {w:6,t:"Saved for later",g:"Finished posts held back so these weeks aren't crowded. Ready to drop in after 10 January."}];
 const P=[
 {d:15,w:2,f:"reel",c:"live",t:"Live recap reel",vid:"Live_Recap_Reel",foot:"Edited reel ready: Live_Recap_Reel.mp4 (34s, from the live, with backing music).",
@@ -253,6 +255,21 @@ const P=[
 {d:35,w:5,f:"reel",c:"live",t:"Live clip: how to overcome self doubt",vid:"Clip_Self_Doubt",foot:"Edited clip from the 13 Dec live: Clip_Self_Doubt.mp4 (question card, LIVE dot, backing music).",
  s:[""],
  cap:"How do you overcome self doubt? Dani's answer from the last free live. The next one is tomorrow.\n\nWhich Confidence Type are you? Take the free quiz, link in bio. Next free live with Dani: Tuesday 5 January \ud83e\udd0d\n\n#selfdoubt #confidence #mindset #theconfidencerebirth"},
+{d:44,w:7,f:"car",c:"value",m:"headtoe",t:"Why do I hate how I look in photos?",
+ s:["[hand]Why do I ==hate== how I look in photos?", "The mirror ==flips you.==\n[sm]You're used to your mirror face. A photo shows the side everyone else sees, and your brain reads unfamiliar as wrong.", "In a photo, ==you go looking for flaws.==\n[sm]In the mirror you glance. In a photo you zoom in on purpose.", "Nobody looks at you ==the way you do.==\n[sm]They see your laugh, your energy, the moment.\n[pen]not your arms ♡", "Next photo:\n==find one thing you like first.==\n[pen]then put the phone down", "Which Confidence Type are you?\n==Take the free quiz.==\n[sm]Link in bio"],
+ cap:"Be honest: how many photos of yourself have you deleted this year? 🙋‍♀️\n\nThe camera isn't lying, but your eyes are looking for flaws. Save this for the next time you see a photo of you.\n\nWhich Confidence Type are you? Take the free quiz, link in bio.\n\n#selflove #bodyconfidence #confidence #theconfidencerebirth"},
+{d:26,w:3,f:"car",c:"value",m:"boundary",t:"Why do I say yes when every part of me means no?",
+ s:["[hand]Why do I say yes when every part of me ==means no?==", "Because no used to ==cost you something.==\n[sm]Approval, peace, love. Your body remembers, even when you don't.", "Sound familiar?\n[sm]You say yes before they've finished asking.\nYou rehearse the no, then cave.\nYou feel guilty for resting.", "A no to them\n==is a yes to you.==", "Start small:\n==\"Let me check and get back to you.\"==\n[pen]buy yourself time ♡", "Which Confidence Type are you?\n==Take the free quiz.==\n[sm]Link in bio"],
+ cap:"If saying no makes your heart race, this one's for you 🤍\n\nA no to them is a yes to you. Send this to the friend who always says yes.\n\nWhich Confidence Type are you? Take the free quiz, link in bio.\n\n#peoplepleaser #boundaries #confidence #theconfidencerebirth"},
+{d:46,w:7,f:"car",c:"value",m:"beyond",t:"Why do I replay every conversation the second I get home?",
+ s:["[hand]Why do I replay every conversation the ==second I get home?==", "You're not dramatic.\n==You're scanning for danger.==\n[sm]Did I say too much? Are they upset? Am I still liked?", "Here's the thing:\n==they're not replaying it.==\n[pen]promise", "Try this tonight:\n[sm]Write the replay down once. Then close the notebook. It's out of your head and on paper.", "That's the ==Overthinker== Confidence Type.\n[sm]Most women are a mix of two.", "Which Confidence Type are you?\n==Take the free quiz.==\n[sm]Link in bio"],
+ cap:"Home from the party, replaying every word you said? 🙃\n\nYou're not dramatic. Your brain is scanning for danger. Save this for the next replay.\n\nWhich Confidence Type are you? Take the free quiz, link in bio.\n\n#overthinking #confidence #anxiety #theconfidencerebirth"},
+{d:48,w:7,f:"car",c:"value",m:"gogetter",t:"5 reasons compliments make you so uncomfortable",
+ s:["[hand]5 reasons compliments make you so ==uncomfortable==", "1. You only count ==what you haven't done yet.==", "2. You think if it came easy, ==it doesn't count.==", "3. You were praised for being good, ==not for being you.==", "4. You're scared they'll ==expect it again.==", "5. You've never practised ==just saying thank you.==\n[pen]full stop. no \"but\" ♡", "Which Confidence Type are you?\n==Take the free quiz.==\n[sm]Link in bio"],
+ cap:"Which one hit hardest? Tell us below 👇\n\nNext time someone compliments you, just say thank you. Full stop.\n\nWhich Confidence Type are you? Take the free quiz, link in bio.\n\n#imposter #selfworth #confidence #theconfidencerebirth"},
+{d:42,w:7,f:"car",c:"value",m:"beyond",t:"Why does my confidence disappear around certain people?",
+ s:["[hand]Why does my confidence ==disappear== around certain people?", "Some people make you feel safe.\n==Others make you perform.==", "Signs you're performing:\n[sm]You go quiet.\nYou over explain.\nYou laugh at things that aren't funny.", "You don't lose your confidence.\n==You hand it over.==", "Notice who you shrink around.\n==That's information, not failure.==\n[pen]read that again", "Learn to keep it, with Dani.\n==Next free live: Tue 5 Jan.==\n[sm]Join the free community, link in bio"],
+ cap:"You don't lose your confidence around certain people. You hand it over 🤍\n\nSend this to someone who needs to hear it.\n\nWhich Confidence Type are you? Take the free quiz, link in bio.\n\n#confidence #selfworth #glowup #theconfidencerebirth"},
 {d:12,w:1,f:"reel",c:"reel",t:"Quiz reveal reel: People Pleaser Confidence Type",mc:true,vid:"PP",foot:"Edited reel ready: PP_Reel_Edited.mp4 (39s, captions, zooms, end card).",
  s:["Do you say yes ==when you mean no?==","3 signs: you can't say no, you avoid conflict, ==you feel responsible for everyone.==","End card: Which Confidence Type ==are you?=="],
  cap:"Do you say yes when you mean no? 🤍\n\nThis is the People Pleaser Confidence Type. There are six types in total. Find yours with the free Confidence Quiz, link in bio. Takes two minutes.\n\n#confidencequiz #peoplepleaser #confidencecoach #theconfidencerebirth"},
@@ -397,9 +414,10 @@ function slideHTML(raw,i,n,p){
   raw=raw.replace(/^\{photo:([^}]+)\}/,(x,u)=>{ph=u;return ""});
   if(ph){const t=md(raw.split("\n[sm]")[0]).replace(/\n/g,"<br>"),sub=raw.split("\n[sm]")[1]||"";return `<div class="slide photo"><div class="pic" style="background-image:url('${ph}')"></div><div class="pc"><p>${t}</p>${sub?`<p class="sm">${md(sub).replace(/\n/g,"<br>")}</p>`:""}</div></div>`}
   raw=raw.replace(/^\{(\w+)\}/,(x,k)=>{med=`<img class="med" src="img/methods/${k}-sm.webp" alt="">`;return ""});
-  if(!med&&i===0&&p.m) med=`<img class="med" src="img/methods/${p.m}-sm.webp" alt="">`;
-  const body=raw.split(/\n(?=\[sm\]|\[pen\])/).map(part=>{
+  if(!med&&i===0&&p.m&&!raw.startsWith("[hand]")) med=`<img class="med" src="img/methods/${p.m}-sm.webp" alt="">`;
+  const body=raw.split(/\n(?=\[sm\]|\[pen\]|\[hand\])/).map(part=>{
     if(part.startsWith("[sm]")) return `<p class="sm">${md(part.slice(4)).replace(/\n/g,"<br>")}</p>`;
+    if(part.startsWith("[hand]")) return `<p class="hand">${md(part.slice(6)).replace(/\n/g,"<br>")}</p>`;
     if(part.startsWith("[pen]")) return `<p class="pen">${md(part.slice(5)).replace(/\n/g,"<br>")}</p>`;
     return `<p>${md(part).replace(/\n/g,"<br>")}</p>`}).join("");
   if(p.f==="reel") return `<div class="slide reel">${i===0?`<div class="foot">${esc(p.foot)}</div>`:""}<span class="n">${i+1}/${n}</span>${body}<span class="h">on screen text</span></div>`;
@@ -425,7 +443,7 @@ document.getElementById("weeks").innerHTML=WEEKS.map(w=>`<section class="week"><
 /* calendar */
 const keys={13:"Free live",25:"Christmas",27:"Live announced",31:"NYE",32:"New Year",36:"Free live",41:"We start"};
 let cal=["Mon","Tue","Wed","Thu","Fri","Sat","Sun"].map(x=>`<div class="dow">${x}</div>`).join("");
-for(let d=7;d<=41;d++){const dn=d>31?(d===32?"1 Jan":d-31):d;const ps=FEED.filter(x=>x.d===d),ss=SP.filter(x=>x.d===d),p=ps[0]||ss[0];
+for(let d=7;d<=48;d++){const dn=d>31?(d===32?"1 Jan":d-31):d;const ps=FEED.filter(x=>x.d===d),ss=SP.filter(x=>x.d===d),p=ps[0]||ss[0];
   const cls=ps.length?"fd":"sd";
   cal+=p?`<a class="day ${cls}${keys[d]?" key":""}" href="#${p.id}" title="${esc([...ps,...ss].map(x=>x.t).join(" + "))}"><span>${dn}</span>${keys[d]?`<small>${keys[d]}</small>`:""}<span class="bdg">${ps.map(x=>`<em class="fm">${F2[x.f]}</em>`).join("")}${ss.length?`<em class="fm st">Story</em>`:""}</span></a>`
         :(d<11?`<div class="day off" aria-hidden="true"></div>`:`<div class="day off"><span>${dn}</span></div>`)}
