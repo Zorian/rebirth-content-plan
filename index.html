@@ -48,6 +48,7 @@ h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.05;margin:0;text
 .dow{font-size:12px;color:var(--mut);text-align:center}
 .day{aspect-ratio:1/1.05;border-radius:8px;background:var(--bg);border:1px solid var(--line);padding:5px 6px;display:flex;flex-direction:column;justify-content:space-between;text-decoration:none;color:var(--ink);font-size:13px}
 .day.fd{background:#FBF3D2;border-color:#E9CF6A}.day.sd{background:#E3EEF8;border-color:#9DBEDD}
+.day.fd,.day.sd{color:#2B2623}.day.fd>span:first-child,.day.sd>span:first-child{font-weight:600}
 :root[data-theme=dark] .day.fd{background:#3a3420}:root[data-theme=dark] .day.sd{background:#1f2a35}
 .day .bdg{display:flex;flex-wrap:wrap;gap:3px}.day em.fm.st,.key2 em.fm.st{background:#BBD5EE}
 .key2{display:flex;gap:8px;margin:-4px 0 12px}.key2 em.fm{font:600 12px var(--sans);font-style:normal;background:var(--butter);color:#2B2623;border-radius:6px;padding:3px 8px}
@@ -66,7 +67,7 @@ a.day:hover,a.day:focus-visible{border-color:var(--ink);outline:none}
   <div class="hero">
     <div>
       <h1>December &amp; January content plan</h1>
-      <p class="lede"><b id="fPosts">17</b> feed posts from 11 Dec to 10 Jan. About 5 a week, not every day. Stories and Dani's own posts go on top.</p>
+      <p class="lede"><b id="fPosts">17</b> feed posts from 11 Dec to 10 Jan, one a day at 9pm Dubai. Stories and Dani's own posts go on top.</p>
     </div>
     <div class="cal" aria-label="Posting calendar, December to January">
       <h2>When we post</h2><p class="key2"><em class="fm">Feed post</em><em class="fm st">Story</em></p>
@@ -443,7 +444,7 @@ document.getElementById("weeks").innerHTML=WEEKS.map(w=>`<section class="week"><
 /* calendar */
 const keys={13:"Free live",25:"Christmas",27:"Live announced",31:"NYE",32:"New Year",36:"Free live",41:"We start"};
 let cal=["Mon","Tue","Wed","Thu","Fri","Sat","Sun"].map(x=>`<div class="dow">${x}</div>`).join("");
-for(let d=7;d<=48;d++){const dn=d>31?(d===32?"1 Jan":d-31):d;const ps=FEED.filter(x=>x.d===d),ss=SP.filter(x=>x.d===d),p=ps[0]||ss[0];
+for(let d=7;d<=41;d++){const dn=d>31?(d===32?"1 Jan":d-31):d;const ps=FEED.filter(x=>x.d===d),ss=SP.filter(x=>x.d===d),p=ps[0]||ss[0];
   const cls=ps.length?"fd":"sd";
   cal+=p?`<a class="day ${cls}${keys[d]?" key":""}" href="#${p.id}" title="${esc([...ps,...ss].map(x=>x.t).join(" + "))}"><span>${dn}</span>${keys[d]?`<small>${keys[d]}</small>`:""}<span class="bdg">${ps.map(x=>`<em class="fm">${F2[x.f]}</em>`).join("")}${ss.length?`<em class="fm st">Story</em>`:""}</span></a>`
         :(d<11?`<div class="day off" aria-hidden="true"></div>`:`<div class="day off"><span>${dn}</span></div>`)}
