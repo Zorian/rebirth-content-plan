@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Rebirth Challenge</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Montserrat:wght@400;500;600;700&family=Reenie+Beanie&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F7F3EA;--bg2:#EFE8DA;--card:#FCFAF5;--ink:#2B2623;--ink2:#4A433E;--mut:#776D66;--pen:#B4382F;--line:rgba(43,38,35,.14);--butter:#F3E2A0;--butter2:#FBF1C9;--butterline:#E6CF7A;
+--serif:"Instrument Serif","Times New Roman",serif;--sans:"Montserrat","Helvetica Neue",Arial,sans-serif;--hand:"Reenie Beanie","Kalam",cursive}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans);overflow-x:clip}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.05;margin:0;text-wrap:balance}
+p{margin:0}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(5vw,16px)}
+.band{padding-block:clamp(36px,5vw,72px);border-top:1px solid var(--line)}
+.note{font-family:var(--hand);color:var(--pen);font-size:28px;line-height:1}
+.kicker{font-size:13px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--mut);margin-bottom:10px}
+.band h2{font-size:clamp(32px,4vw,48px);margin-bottom:10px}
+.sub{color:var(--ink2);max-width:60ch;margin-bottom:26px}
+.hl{position:relative;z-index:0;padding:0 .08em;box-decoration-break:clone;-webkit-box-decoration-break:clone;background:url(../img/hl-1.webp) center/100% 86% no-repeat}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px 28px}
+.card.y{background:var(--butter2);border-color:var(--butterline)}
+.card h3{font-size:30px;margin-bottom:8px}
+ul.list{margin:0;padding-left:20px}
+ul.list li{margin-bottom:6px}
+
+/* header + hero */
+.top{padding-top:clamp(22px,3vw,40px)}
+.brand{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.brand img{height:52px;width:auto}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:start;margin:30px 0 clamp(36px,5vw,64px)}
+.hero h1{font-size:clamp(46px,6vw,76px)}
+.lede{color:var(--ink2);max-width:44ch;margin:16px 0 22px;font-size:17px}
+.facts{display:flex;flex-wrap:wrap;gap:12px 30px;margin:0;padding:0;list-style:none}
+.facts b{display:block;font-family:var(--serif);font-weight:400;font-size:40px;line-height:1}
+.facts span{font-size:13px;color:var(--mut)}
+.cal{background:var(--bg2);border-radius:16px;padding:20px 20px 16px;border:1px solid var(--line)}
+.cal h2{font-size:28px;margin-bottom:12px}
+.grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
+.dow{font-size:12px;color:var(--mut);text-align:center}
+.d{aspect-ratio:1/1.05;border-radius:8px;background:var(--bg);border:1px solid var(--line);padding:5px 6px;display:flex;flex-direction:column;justify-content:space-between;font-size:13px}
+.d.off{opacity:.3;background:transparent}
+.d small{font-family:var(--hand);color:var(--pen);font-size:16px;line-height:.9}
+.d.ws{background:#fff;border:2px solid var(--pen)}
+.d.ch{background:var(--butter2);border-color:var(--butterline)}
+.d.vip{background:var(--butter);border-color:#D9B94A}
+.d.sale{background:#EAF0E2;border-color:#B7C9A3}
+.d.go{background:var(--ink);color:#F7F3EA;border-color:var(--ink)}
+.d.go small{color:#F3E2A0}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:12px;font-size:12.5px;color:var(--ink2)}
+.legend span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:4px;margin-right:6px;vertical-align:-1px;background:var(--c);border:1px solid rgba(0,0,0,.15)}
+
+/* why */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.flow{font-size:14px;font-weight:600;margin-bottom:12px}
+.flow em{margin:0 6px;font-family:var(--hand);font-style:normal;font-weight:400;color:var(--pen);font-size:24px}
+.aside{margin-top:22px}
+
+/* journey */
+.path{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:end}
+.st{border-radius:16px;padding:24px 26px;display:flex;flex-direction:column;gap:8px;border:1px solid var(--line);background:var(--card)}
+.st.s1{min-height:230px}.st.s2{min-height:290px;background:var(--butter2);border-color:var(--butterline)}.st.s3{min-height:350px;background:var(--ink);color:#F7F3EA;border-color:var(--ink)}
+.st .when{font-family:var(--hand);color:var(--pen);font-size:26px;line-height:1}
+.st.s3 .when{color:#F3E2A0}
+.st h3{font-size:36px}
+.st .price{font-weight:600}
+.st .job{font-size:15px;color:var(--ink2)}.st.s3 .job{color:#CFC5B8}
+
+/* tickets */
+.tix{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.tk{position:relative}
+.tk .amt{font-family:var(--serif);font-size:72px;line-height:1;margin:4px 0}
+.tk .for{font-family:var(--serif);font-style:italic;font-size:22px;color:var(--ink2);padding-bottom:14px;margin-bottom:14px;border-bottom:1px solid var(--line)}
+.tk .tag{position:absolute;right:24px;top:22px;transform:rotate(-4deg)}
+
+/* signal */
+.sig{display:grid;grid-template-columns:1fr auto 1fr;gap:14px 18px;align-items:center;max-width:820px}
+.sig .card{padding:18px 24px}
+.sig b{font-family:var(--serif);font-weight:400;font-size:32px;display:block;line-height:1.1}
+.sig span{font-size:14px;color:var(--mut)}
+.sig .arr{font-family:var(--hand);color:var(--pen);font-size:40px}
+.credit{margin-top:22px;max-width:820px}
+
+/* week */
+.week{display:grid;grid-template-columns:repeat(7,minmax(150px,1fr));border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--card)}
+.scroller{overflow-x:auto;-webkit-overflow-scrolling:touch;padding-bottom:6px}
+.day{padding:18px 16px;border-right:1px solid var(--line);display:flex;flex-direction:column;gap:4px;min-height:360px}
+.day:last-child{border-right:none}
+.day.v{background:var(--butter2)}
+.day .dn{font-family:var(--hand);color:var(--pen);font-size:26px;line-height:1}
+.day .dd{font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--mut)}
+.day h3{font-size:28px;margin:6px 0 10px;padding-bottom:10px;border-bottom:1px solid var(--line)}
+.day ul{list-style:none;margin:0;padding:0;font-size:14.5px;line-height:1.4}
+.day li{margin-bottom:9px}
+.day .tg{margin-top:auto;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--mut)}
+.day.v .tg{color:#8A6E14}
+.swipe{display:none;margin-top:8px}
+
+/* rhythm, rewards, roles, decide */
+.four{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.four .card .note,.three .card .note{font-size:24px;display:block;margin-bottom:4px}
+.four .card h3,.three .card h3{font-size:28px}
+.four p,.three p{font-size:15px;color:var(--ink2)}
+.card p.pick{font-family:var(--hand);color:var(--pen);font-size:26px;line-height:1;margin-top:10px}
+
+/* close */
+.close{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(24px,5vw,72px);align-items:center}
+.close h2{font-size:clamp(36px,4.6vw,58px)}
+.close img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:20px}
+.close .note{font-size:40px;margin-top:18px;display:block}
+footer{padding:30px 0 50px;text-align:center}
+
+@media(max-width:860px){
+ .hero,.two,.tix,.close{grid-template-columns:minmax(0,1fr)}
+ .path{grid-template-columns:1fr}.st.s1,.st.s2,.st.s3{min-height:0}
+ .four{grid-template-columns:1fr 1fr}.three{grid-template-columns:1fr}
+ .swipe{display:block}
+ .close img{max-width:420px}
+}
+@media(max-width:520px){
+ .four{grid-template-columns:1fr}
+ .sig{grid-template-columns:1fr}.sig .arr{transform:rotate(90deg);justify-self:center;line-height:.6}
+ .d small{display:none}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<header class="wrap top">
+  <div class="brand"><img src="../logo.png" alt="The Confidence Rebirth" width="158" height="52"><span class="note">our plan for January</span></div>
+  <div class="hero">
+    <div>
+      <h1>The Rebirth <span class="hl">Challenge</span></h1>
+      <p class="lede">A paid week with you, between the free workshop and coaching. You still teach, but the real job is finding the women who are ready.</p>
+      <ul class="facts">
+        <li><b>$97</b><span>5 day challenge</span></li>
+        <li><b>$297</b><span>VIP, 7 days</span></li>
+        <li><b>24 Jan</b><span>coaching starts</span></li>
+      </ul>
+    </div>
+    <div class="cal" aria-label="January 2027 calendar">
+      <h2>January 2027</h2>
+      <div class="grid" id="cal"></div>
+      <div class="legend">
+        <span style="--c:#fff">Free workshop</span>
+        <span style="--c:#FBF1C9">Challenge</span>
+        <span style="--c:#F3E2A0">VIP days</span>
+        <span style="--c:#EAF0E2">Doors open</span>
+        <span style="--c:#2B2623">Coaching starts</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="band wrap">
+  <p class="kicker">The idea</p>
+  <h2>Free to $3,333 is a big jump.</h2>
+  <div class="two">
+    <div class="card"><h3>Right now</h3>
+      <p class="flow">Free workshop <em>big gap</em> $3,333 / $8,888</p>
+      <ul class="list"><li>They’ve had one evening with you</li><li>Lots of interest, but hard to tell who’s serious</li><li>We ask for high ticket straight away</li></ul></div>
+    <div class="card y"><h3>With the challenge</h3>
+      <p class="flow">Free workshop, then a paid week with you, then coaching</p>
+      <ul class="list"><li>They spend a whole week with you, every day</li><li>They’ve already paid, so they’re serious</li><li>Coaching becomes the obvious next step</li></ul></div>
+  </div>
+</section>
+
+<section class="band wrap">
+  <p class="kicker">The journey</p>
+  <h2>Three steps, each one warmer.</h2>
+  <p class="sub">Everyone starts free. Each step costs a little more and shows us a little more about who’s ready.</p>
+  <div class="path">
+    <div class="st s1"><span class="when">Tue 5 Jan</span><h3>Free workshop</h3><span class="price">Free</span><p class="job">Wins their trust. The ending invites them to the challenge.</p></div>
+    <div class="st s2"><span class="when">Mon 11 to Sun 17 Jan</span><h3>The Rebirth Challenge</h3><span class="price">$97 or $297 VIP</span><p class="job">A real week with you. Shows us who’s ready.</p></div>
+    <div class="st s3"><span class="when">Starts Sun 24 Jan</span><h3>Coaching</h3><span class="price">Group $3,333 · 1:1 $8,888</span><p class="job">The transformation. Your method, your 5 pillars.</p></div>
+  </div>
+</section>
+
+<section class="band wrap">
+  <p class="kicker">Two ways in</p>
+  <h2>Pick your ticket.</h2>
+  <p class="sub">VIP is offered straight after checkout, which is when most people say yes to it.</p>
+  <div class="tix">
+    <div class="card tk"><h3>The Challenge</h3><div class="amt">$97</div><div class="for">5 days with you</div>
+      <ul class="list"><li>5 daily live calls with you, Mon to Fri</li><li>One of your 5 pillars each day</li><li>A daily task and workbook page</li><li>Challenge chat in Circle</li><li>Before and after confidence score</li></ul></div>
+    <div class="card y tk"><span class="note tag">the serious ones</span><h3>VIP</h3><div class="amt">$297</div><div class="for">7 days, closer to you</div>
+      <ul class="list"><li>Everything in the Challenge</li><li>2 extra VIP days, Sat and Sun</li><li>Small group hot seats with you</li><li>Their own personal confidence plan</li><li>First in line for coaching and 1:1</li></ul></div>
+  </div>
+</section>
+
+<section class="band wrap">
+  <p class="kicker">What the ticket tells us</p>
+  <h2>Who to talk to first.</h2>
+  <p class="sub">Both coaching offers stay open to everyone. The ticket just shows us where each woman is likely to land.</p>
+  <div class="sig">
+    <div class="card"><b>$97</b><span>Interested, wants a taste</span></div><div class="arr">&rarr;</div><div class="card"><b>Group coaching</b><span>$3,333</span></div>
+    <div class="card y"><b>$297 VIP</b><span>Ready to go all in</span></div><div class="arr">&rarr;</div><div class="card y"><b>1:1 with you</b><span>$8,888</span></div>
+  </div>
+  <div class="card y credit"><b>Their ticket comes off their coaching</b> if they join by Fri 22 Jan. So $97 or $297 is never wasted, and it gives them a real reason to say yes that week.</div>
+</section>
+
+<section class="band wrap">
+  <p class="kicker">The week</p>
+  <h2>One pillar a day.</h2>
+  <p class="sub">Days 1 to 5 follow your 5 pillars, so the challenge is a real taste of coaching. Days 6 and 7 are VIP only.</p>
+  <div class="scroller"><div class="week">
+    <div class="day"><span class="dn">Day 1</span><span class="dd">Mon 11</span><h3>Reawaken</h3><ul><li>Where am I really?</li><li>Confidence audit</li><li>Before score</li><li>Task: your story</li></ul></div>
+    <div class="day"><span class="dn">Day 2</span><span class="dd">Tue 12</span><h3>Repair</h3><ul><li>Meet your inner critic</li><li>What she says</li><li>Task: answer her back</li></ul></div>
+    <div class="day"><span class="dn">Day 3</span><span class="dd">Wed 13</span><h3>Rewire</h3><ul><li>Rewrite one belief</li><li>Your new truth</li><li>Task: post it</li></ul><span class="tg">Applications open</span></div>
+    <div class="day"><span class="dn">Day 4</span><span class="dd">Thu 14</span><h3>Refocus</h3><ul><li>What do you want?</li><li>One boundary</li><li>A client’s story</li><li>Task: one no</li></ul><span class="tg">Find your method</span></div>
+    <div class="day"><span class="dn">Day 5</span><span class="dd">Fri 15</span><h3>Rebuild</h3><ul><li>One bold action</li><li>After score</li><li>Prize draw</li><li>Coaching invite</li></ul><span class="tg">Doors open</span></div>
+    <div class="day v"><span class="dn">Day 6</span><span class="dd">Sat 16</span><h3>Hot seats</h3><ul><li>Small groups</li><li>Live with you</li><li>Real coaching</li></ul><span class="tg">VIP</span></div>
+    <div class="day v"><span class="dn">Day 7</span><span class="dd">Sun 17</span><h3>Your plan</h3><ul><li>Personal confidence plan</li><li>Her next step</li><li>Private 1:1 invite</li></ul><span class="tg">VIP</span></div>
+  </div></div>
+  <p class="note swipe">swipe for the whole week</p>
+</section>
+
+<section class="band wrap">
+  <p class="kicker">Every day looks like</p>
+  <h2>Simple, and the same every day.</h2>
+  <div class="four">
+    <div class="card"><span class="note">Morning</span><h3>The prompt</h3><p>A short post from you in Circle. Today’s pillar and today’s task.</p></div>
+    <div class="card"><span class="note">Same time daily</span><h3>Live call</h3><p>About 45 minutes with you. Teach, then answer their questions live.</p></div>
+    <div class="card"><span class="note">After the call</span><h3>The task</h3><p>A workbook page. They post their answer in the challenge chat.</p></div>
+    <div class="card"><span class="note">Evening</span><h3>The reward</h3><p>Every task posted is an entry into Friday’s prize draw.</p></div>
+  </div>
+</section>
+
+<section class="band wrap">
+  <p class="kicker">Rewards</p>
+  <h2>Reasons to show up every day.</h2>
+  <p class="sub">The women who post every day are the ones we call first.</p>
+  <div class="three">
+    <div class="card"><h3>The prize draw</h3><p>One entry for every task posted, drawn live on Friday. The prize: a free 1:1 session with you.</p></div>
+    <div class="card"><h3>Their score</h3><p>Before score on day 1, after score on day 5. They see their own progress in numbers.</p></div>
+    <div class="card"><h3>The certificate</h3><p>Finish all 5 days and get a Rebirth certificate. Made to share on their stories, so it markets the next round.</p></div>
+  </div>
+</section>
+
+<section class="band wrap">
+  <p class="kicker">Who does what</p>
+  <h2>You show up. We handle the rest.</h2>
+  <div class="two">
+    <div class="card y"><h3>You</h3><ul class="list"><li>5 live calls, Mon to Fri, about 45 minutes</li><li>2 VIP sessions, Sat and Sun</li><li>A short morning post each day (we can draft it)</li><li>Being you. That’s what sells it.</li></ul></div>
+    <div class="card"><h3>Us</h3><ul class="list"><li>Challenge and VIP spaces in Circle</li><li>Checkout, VIP upsell and reminders</li><li>Workbook pages, certificate and prize</li><li>Tracking who shows up and posts</li><li>Coaching sales calls and messages</li></ul></div>
+  </div>
+</section>
+
+<section class="band wrap">
+  <p class="kicker">Let’s decide together</p>
+  <h2>Four things to agree.</h2>
+  <div class="four">
+    <div class="card"><h3>Workshop night price</h3><p>$47 for 24 hours after the workshop, then $97? It fills the challenge fast.</p><p class="pick">yes or no</p></div>
+    <div class="card"><h3>Call time</h3><p>One time every day. Most of the women are in the US, so we pick a time that works there.</p><p class="pick">your call</p></div>
+    <div class="card"><h3>The prize</h3><p>A free 1:1 session with you, or something else you’d love to give?</p><p class="pick">your call</p></div>
+    <div class="card"><h3>The name</h3><p>The Rebirth Challenge, or something that feels more like you?</p><p class="pick">your call</p></div>
+  </div>
+</section>
+
+<section class="band wrap">
+  <div class="close">
+    <div>
+      <p class="kicker">The goal</p>
+      <h2>A full first season, filled by women who already <span class="hl">know you.</span></h2>
+      <span class="note">Your rebirth starts now.</span>
+    </div>
+    <img src="../photos/street-smiling.jpg" alt="Dani smiling against a white brick wall">
+  </div>
+</section>
+</main>
+
+<footer class="wrap"><img src="../logo.png" alt="The Confidence Rebirth" width="120" height="40" style="height:40px;width:auto;opacity:.8"></footer>
+
+<script>
+(function(){
+  const g=document.getElementById('cal');
+  ['M','T','W','T','F','S','S'].forEach(d=>{const e=document.createElement('div');e.className='dow';e.textContent=d;g.appendChild(e)});
+  // 1 Jan 2027 is a Friday: 4 blanks in a Monday-first grid
+  for(let k=0;k<4;k++){const e=document.createElement('div');e.className='d off';g.appendChild(e)}
+  const mark={5:['ws','Workshop'],11:['ch','Day 1'],12:['ch','Day 2'],13:['ch','Day 3'],14:['ch','Day 4'],15:['ch','Day 5'],16:['vip','VIP'],17:['vip','VIP'],18:['sale',''],19:['sale',''],20:['sale',''],21:['sale',''],22:['sale','Last day'],24:['go','Coaching']};
+  for(let n=1;n<=31;n++){const e=document.createElement('div');const m=mark[n];e.className='d'+(m?' '+m[0]:'');e.innerHTML='<span>'+n+'</span>'+(m&&m[1]?'<small>'+m[1]+'</small>':'');g.appendChild(e)}
+})();
+</script>
+</body>
+</html>
