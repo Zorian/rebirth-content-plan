@@ -155,7 +155,7 @@ footer{padding:30px 0 50px;text-align:center}
         <span style="--c:#fff">Free workshop</span>
         <span style="--c:#FBF1C9">Challenge</span>
         <span style="--c:#F3E2A0">VIP days</span>
-        <span style="--c:#EAF0E2">Doors open</span>
+        <span style="--c:#EAF0E2">Sales days (coaching on sale)</span>
         <span style="--c:#2B2623">Coaching starts</span>
       </div>
     </div>
@@ -293,7 +293,7 @@ footer{padding:30px 0 50px;text-align:center}
   ['M','T','W','T','F','S','S'].forEach(d=>{const e=document.createElement('div');e.className='dow';e.textContent=d;g.appendChild(e)});
   // 1 Jan 2027 is a Friday: 4 blanks in a Monday-first grid
   for(let k=0;k<4;k++){const e=document.createElement('div');e.className='d off';g.appendChild(e)}
-  const mark={5:['ws','Workshop'],11:['ch','Day 1'],12:['ch','Day 2'],13:['ch','Day 3'],14:['ch','Day 4'],15:['ch','Day 5'],16:['vip','VIP'],17:['vip','VIP'],18:['sale',''],19:['sale',''],20:['sale',''],21:['sale',''],22:['sale','Last day'],24:['go','Coaching']};
+  const mark={5:['ws','Workshop'],11:['ch','Day 1'],12:['ch','Day 2'],13:['ch','Day 3'],14:['ch','Day 4'],15:['ch','Doors open'],16:['vip','VIP'],17:['vip','VIP'],18:['sale','Sales'],19:['sale','Sales'],20:['sale','Sales'],21:['sale','Sales'],22:['sale','Last day'],24:['go','Coaching']};
   for(let n=1;n<=31;n++){const e=document.createElement('div');const m=mark[n];e.className='d'+(m?' '+m[0]:'');e.innerHTML='<span>'+n+'</span>'+(m&&m[1]?'<small>'+m[1]+'</small>':'');g.appendChild(e)}
 })();
 </script>
