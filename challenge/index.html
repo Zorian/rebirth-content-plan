@@ -106,6 +106,8 @@ ul.list li{margin-bottom:6px}
 .four .card .note,.three .card .note{font-size:24px;display:block;margin-bottom:4px}
 .four .card h3,.three .card h3{font-size:28px}
 .four p,.three p{font-size:15px;color:var(--ink2)}
+.modes{margin-bottom:22px}.modes .note{font-size:24px;display:block;margin-bottom:4px}.modes p{color:var(--ink2)}
+.decide{grid-template-columns:repeat(3,1fr)}
 .card p.pick{font-family:var(--hand);color:var(--pen);font-size:26px;line-height:1;margin-top:10px}
 
 /* close */
@@ -116,6 +118,7 @@ ul.list li{margin-bottom:6px}
 footer{padding:30px 0 50px;text-align:center}
 
 @media(max-width:860px){
+ .decide{grid-template-columns:1fr 1fr}
  .hero,.two,.tix,.close{grid-template-columns:minmax(0,1fr)}
  .path{grid-template-columns:1fr}.st.s1,.st.s2,.st.s3{min-height:0}
  .four{grid-template-columns:1fr 1fr}.three{grid-template-columns:1fr}
@@ -123,6 +126,7 @@ footer{padding:30px 0 50px;text-align:center}
  .close img{max-width:420px}
 }
 @media(max-width:520px){
+ .decide{grid-template-columns:1fr}
  .four{grid-template-columns:1fr}
  .sig{grid-template-columns:1fr}.sig .arr{transform:rotate(90deg);justify-self:center;line-height:.6}
  .d small{display:none}
@@ -189,9 +193,9 @@ footer{padding:30px 0 50px;text-align:center}
   <p class="sub">VIP is offered straight after checkout, which is when most people say yes to it.</p>
   <div class="tix">
     <div class="card tk"><h3>The Challenge</h3><div class="amt">$97</div><div class="for">5 days with you</div>
-      <ul class="list"><li>5 daily live calls with you, Mon to Fri</li><li>One of your 5 pillars each day</li><li>A daily task and workbook page</li><li>Challenge chat in Circle</li><li>Before and after confidence score</li></ul></div>
+      <ul class="list"><li>5 daily live classes, Mon to Fri, with you teaching</li><li>Questions answered from the chat</li><li>One of your 5 pillars each day</li><li>A daily task and workbook page</li><li>Challenge chat in Circle</li><li>Before and after confidence score</li></ul></div>
     <div class="card y tk"><span class="note tag">the serious ones</span><h3>VIP</h3><div class="amt">$297</div><div class="for">7 days, closer to you</div>
-      <ul class="list"><li>Everything in the Challenge</li><li>2 extra VIP days, Sat and Sun</li><li>Small group hot seats with you</li><li>Their own personal confidence plan</li><li>First in line for coaching and 1:1</li></ul></div>
+      <ul class="list"><li>Everything in the Challenge</li><li>2 VIP live calls, Sat and Sun, cameras on</li><li>They talk to you face to face and ask anything</li><li>A real taste of what group coaching feels like</li><li>Their own personal confidence plan</li><li>First in line for coaching and 1:1</li></ul></div>
   </div>
 </section>
 
@@ -209,15 +213,19 @@ footer{padding:30px 0 50px;text-align:center}
 <section class="band wrap">
   <p class="kicker">The week</p>
   <h2>One pillar a day.</h2>
-  <p class="sub">Days 1 to 5 follow your 5 pillars, so the challenge is a real taste of coaching. Days 6 and 7 are VIP only.</p>
+  <p class="sub">Days 1 to 5 follow your 5 pillars, with you teaching. Days 6 and 7 are VIP only, and that’s where it turns into a conversation.</p>
+  <div class="two modes">
+    <div class="card"><span class="note">Days 1 to 5 · everyone</span><h3>You teach</h3><p>A live class. You talk and teach, they watch and drop questions in the chat. You answer a few at the end.</p></div>
+    <div class="card y"><span class="note">Days 6 and 7 · VIP</span><h3>Cameras on</h3><p>A live call room. They come on camera, speak to you and get coached in front of the group. This is exactly how group coaching feels, so the next step sells itself.</p></div>
+  </div>
   <div class="scroller"><div class="week">
     <div class="day"><span class="dn">Day 1</span><span class="dd">Mon 11</span><h3>Reawaken</h3><ul><li>Where am I really?</li><li>Confidence audit</li><li>Before score</li><li>Task: your story</li></ul></div>
     <div class="day"><span class="dn">Day 2</span><span class="dd">Tue 12</span><h3>Repair</h3><ul><li>Meet your inner critic</li><li>What she says</li><li>Task: answer her back</li></ul></div>
     <div class="day"><span class="dn">Day 3</span><span class="dd">Wed 13</span><h3>Rewire</h3><ul><li>Rewrite one belief</li><li>Your new truth</li><li>Task: post it</li></ul><span class="tg">Applications open</span></div>
     <div class="day"><span class="dn">Day 4</span><span class="dd">Thu 14</span><h3>Refocus</h3><ul><li>What do you want?</li><li>One boundary</li><li>A client’s story</li><li>Task: one no</li></ul><span class="tg">Find your method</span></div>
     <div class="day"><span class="dn">Day 5</span><span class="dd">Fri 15</span><h3>Rebuild</h3><ul><li>One bold action</li><li>After score</li><li>Prize draw</li><li>Coaching invite</li></ul><span class="tg">Doors open</span></div>
-    <div class="day v"><span class="dn">Day 6</span><span class="dd">Sat 16</span><h3>Hot seats</h3><ul><li>Small groups</li><li>Live with you</li><li>Real coaching</li></ul><span class="tg">VIP</span></div>
-    <div class="day v"><span class="dn">Day 7</span><span class="dd">Sun 17</span><h3>Your plan</h3><ul><li>Personal confidence plan</li><li>Her next step</li><li>Private 1:1 invite</li></ul><span class="tg">VIP</span></div>
+    <div class="day v"><span class="dn">Day 6</span><span class="dd">Sat 16</span><h3>Hot seats</h3><ul><li>Cameras on</li><li>They speak to you</li><li>Coached live</li></ul><span class="tg">VIP</span></div>
+    <div class="day v"><span class="dn">Day 7</span><span class="dd">Sun 17</span><h3>Your plan</h3><ul><li>Cameras on</li><li>Personal confidence plan</li><li>Her next step</li><li>Private 1:1 invite</li></ul><span class="tg">VIP</span></div>
   </div></div>
   <p class="note swipe">swipe for the whole week</p>
 </section>
@@ -227,7 +235,7 @@ footer{padding:30px 0 50px;text-align:center}
   <h2>Simple, and the same every day.</h2>
   <div class="four">
     <div class="card"><span class="note">Morning</span><h3>The prompt</h3><p>A short post from you in Circle. Today’s pillar and today’s task.</p></div>
-    <div class="card"><span class="note">Same time daily</span><h3>Live call</h3><p>About 45 minutes with you. Teach, then answer their questions live.</p></div>
+    <div class="card"><span class="note">Same time daily</span><h3>Live class</h3><p>About 45 minutes. You teach, they watch and ask in the chat.</p></div>
     <div class="card"><span class="note">After the call</span><h3>The task</h3><p>A workbook page. They post their answer in the challenge chat.</p></div>
     <div class="card"><span class="note">Evening</span><h3>The reward</h3><p>Every task posted is an entry into Friday’s prize draw.</p></div>
   </div>
@@ -248,15 +256,16 @@ footer{padding:30px 0 50px;text-align:center}
   <p class="kicker">Who does what</p>
   <h2>You show up. We handle the rest.</h2>
   <div class="two">
-    <div class="card y"><h3>You</h3><ul class="list"><li>5 live calls, Mon to Fri, about 45 minutes</li><li>2 VIP sessions, Sat and Sun</li><li>A short morning post each day (we can draft it)</li><li>Being you. That’s what sells it.</li></ul></div>
+    <div class="card y"><h3>You</h3><ul class="list"><li>5 live classes, Mon to Fri, about 45 minutes, teaching</li><li>2 VIP live calls, Sat and Sun, cameras on</li><li>A short morning post each day (we can draft it)</li><li>Being you. That’s what sells it.</li></ul></div>
     <div class="card"><h3>Us</h3><ul class="list"><li>Challenge and VIP spaces in Circle</li><li>Checkout, VIP upsell and reminders</li><li>Workbook pages, certificate and prize</li><li>Tracking who shows up and posts</li><li>Coaching sales calls and messages</li></ul></div>
   </div>
 </section>
 
 <section class="band wrap">
   <p class="kicker">Let’s decide together</p>
-  <h2>Four things to agree.</h2>
-  <div class="four">
+  <h2>Five things to agree.</h2>
+  <div class="four decide">
+    <div class="card y"><h3>VIP cap</h3><p>Cameras on only works if everyone gets a turn. Cap VIP at 20, the same size as a coaching group?</p><p class="pick">yes or no</p></div>
     <div class="card"><h3>Workshop night price</h3><p>$47 for 24 hours after the workshop, then $97? It fills the challenge fast.</p><p class="pick">yes or no</p></div>
     <div class="card"><h3>Call time</h3><p>One time every day. Most of the women are in the US, so we pick a time that works there.</p><p class="pick">your call</p></div>
     <div class="card"><h3>The prize</h3><p>A free 1:1 session with you, or something else you’d love to give?</p><p class="pick">your call</p></div>
