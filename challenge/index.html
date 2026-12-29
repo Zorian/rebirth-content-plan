@@ -46,6 +46,7 @@ ul.list li{margin-bottom:6px}
 .d.off{opacity:.3;background:transparent}
 .d small{font-family:var(--hand);color:var(--pen);font-size:16px;line-height:.9}
 .d.ws{background:#fff;border:2px solid var(--pen)}
+.d.promo{background:#F8E0DA;border-color:#E3B3A9}
 .d.ch{background:var(--butter2);border-color:var(--butterline)}
 .d.vip{background:var(--butter);border-color:#D9B94A}
 .d.sale{background:#EAF0E2;border-color:#B7C9A3}
@@ -153,6 +154,7 @@ footer{padding:30px 0 50px;text-align:center}
       <div class="grid" id="cal"></div>
       <div class="legend">
         <span style="--c:#fff">Free workshop</span>
+        <span style="--c:#F8E0DA">Heavy promo, every day</span>
         <span style="--c:#FBF1C9">Challenge</span>
         <span style="--c:#F3E2A0">VIP days</span>
         <span style="--c:#EAF0E2">Sales days (coaching on sale)</span>
@@ -251,7 +253,7 @@ footer{padding:30px 0 50px;text-align:center}
   ['M','T','W','T','F','S','S'].forEach(d=>{const e=document.createElement('div');e.className='dow';e.textContent=d;g.appendChild(e)});
   // 1 Jan 2027 is a Friday: 4 blanks in a Monday-first grid
   for(let k=0;k<4;k++){const e=document.createElement('div');e.className='d off';g.appendChild(e)}
-  const mark={5:['ws','Workshop'],11:['ch','Day 1'],12:['ch','Day 2'],13:['ch','Day 3'],14:['ch','Day 4'],15:['ch','Doors open'],16:['vip','VIP'],17:['vip','VIP'],18:['sale','Sales'],19:['sale','Sales'],20:['sale','Sales'],21:['sale','Sales'],22:['sale','Last day'],24:['go','Coaching']};
+  const mark={5:['ws','Workshop'],6:['promo','Heavy promo'],7:['promo','Heavy promo'],8:['promo','Heavy promo'],9:['promo','Heavy promo'],10:['promo','Heavy promo'],11:['ch','Day 1'],12:['ch','Day 2'],13:['ch','Day 3'],14:['ch','Day 4'],15:['ch','Doors open'],16:['vip','VIP'],17:['vip','VIP'],18:['sale','Sales'],19:['sale','Sales'],20:['sale','Sales'],21:['sale','Sales'],22:['sale','Last day'],24:['go','Coaching']};
   for(let n=1;n<=31;n++){const e=document.createElement('div');const m=mark[n];e.className='d'+(m?' '+m[0]:'');e.innerHTML='<span>'+n+'</span>'+(m&&m[1]?'<small>'+m[1]+'</small>':'');g.appendChild(e)}
 })();
 </script>
